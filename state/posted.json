@@ -3455,6 +3455,18 @@
       "id": "18661474522053212"
     }
   },
+  "2026-11-28_1500_T3-014": {
+    "facebook": {
+      "at": "2026-11-28T22:02:27+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/1684445409834951/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'co",
+      "id": "1684445409834951"
+    },
+    "instagram": {
+      "at": "2026-11-28T22:01:53+00:00",
+      "first_comment": "17929581519200854",
+      "id": "18005924826029639"
+    }
+  },
   "2026-12-01_1500_C2-052": {
     "facebook": {
       "at": "2026-11-22T13:46:44+00:00",
@@ -4053,6 +4065,17 @@
       "id": "DvsC3VZQ2sg",
       "privacy": "scheduled",
       "publish_at": "2026-11-22T16:00:00-06:00",
+      "status": "private",
+      "thumbnail": true
+    }
+  },
+  "long-08_sat-test-day": {
+    "youtube": {
+      "at": "2026-11-28T22:02:41+00:00",
+      "captions": "off",
+      "id": "xx92nKdcs5I",
+      "privacy": "scheduled",
+      "publish_at": "2026-11-29T16:00:00-06:00",
       "status": "private",
       "thumbnail": true
     }
