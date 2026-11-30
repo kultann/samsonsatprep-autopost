@@ -3672,6 +3672,11 @@
     }
   },
   "2027-01-11_1700_M6-009": {
+    "facebook": {
+      "at": "2026-11-30T01:46:13+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/1156958206702361/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'co",
+      "id": "1156958206702361"
+    },
     "instagram": {
       "at": "2026-11-30T01:31:58+00:00",
       "first_comment": "18023643971736069",
@@ -4043,9 +4048,7 @@
       "id": "1106482728420916",
       "post": "2026-10-25_1700_M3-007"
     },
-    "tries": {
-      "2027-01-11_1700_M6-009": 1
-    }
+    "tries": {}
   },
   "_longform_test": {
     "at": "2026-10-13T19:09:05+00:00",
