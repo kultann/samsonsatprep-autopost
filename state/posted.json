@@ -2719,6 +2719,23 @@
       "skipped": "daily feed cap"
     }
   },
+  "2026-11-08_1700_M4-036": {
+    "facebook": {
+      "at": "2026-12-02T01:33:07+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/1637895810645702/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'co",
+      "id": "1637895810645702"
+    },
+    "instagram": {
+      "at": "2026-12-02T01:31:49+00:00",
+      "first_comment": "18125279242944962",
+      "id": "18134161225888079"
+    },
+    "youtube": {
+      "at": "2026-12-02T01:31:52+00:00",
+      "id": "PETF6zk6ZEc",
+      "related": "long-12_quadratics"
+    }
+  },
   "2026-11-08_1900_q014": {
     "instagram": {
       "on": "2026-11-09T01:00:38+00:00",
