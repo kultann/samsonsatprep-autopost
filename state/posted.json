@@ -3985,6 +3985,18 @@
       "id": "17910792078583120"
     }
   },
+  "2027-01-20_2130_M7-028": {
+    "facebook": {
+      "at": "2026-12-05T01:32:02+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/1448832750568434/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'co",
+      "id": "1448832750568434"
+    },
+    "instagram": {
+      "at": "2026-12-05T01:31:16+00:00",
+      "first_comment": "18105357014384590",
+      "id": "17947806411385559"
+    }
+  },
   "2027-01-23_1700_D1-036": {
     "facebook": {
       "at": "2026-11-18T01:32:24+00:00",
