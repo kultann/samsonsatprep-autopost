@@ -5209,5 +5209,16 @@
       "status": "private",
       "thumbnail": true
     }
+  },
+  "long-21_exponential-growth-decay": {
+    "youtube": {
+      "at": "2026-12-16T22:00:48+00:00",
+      "captions": "off",
+      "id": "Hee4MI8hyp4",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-17T16:00:00-06:00",
+      "status": "private",
+      "thumbnail": true
+    }
   }
 }
