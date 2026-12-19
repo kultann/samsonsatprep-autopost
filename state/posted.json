@@ -5292,5 +5292,16 @@
       "status": "private",
       "thumbnail": true
     }
+  },
+  "long-22_statistics": {
+    "youtube": {
+      "at": "2026-12-19T22:00:59+00:00",
+      "captions": "off",
+      "id": "d6gGWf0tcUI",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-20T16:00:00-06:00",
+      "status": "private",
+      "thumbnail": true
+    }
   }
 }
