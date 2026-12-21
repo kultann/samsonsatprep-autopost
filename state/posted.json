@@ -5351,5 +5351,16 @@
       "status": "private",
       "thumbnail": true
     }
+  },
+  "long-23_adaptive-sat-explained": {
+    "youtube": {
+      "at": "2026-12-21T22:01:14+00:00",
+      "captions": "off",
+      "id": "SUq8bgOKOS0",
+      "privacy": "scheduled",
+      "publish_at": "2026-12-22T16:00:00-06:00",
+      "status": "private",
+      "thumbnail": true
+    }
   }
 }
