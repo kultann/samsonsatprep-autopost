@@ -5,7 +5,8 @@
  "video": "video.mp4",
  "cover": "cover.jpg",
  "platforms": [
-  "instagram"
+  "instagram",
+  "youtube"
  ],
  "caption": "100x is up 900 to 512 and thinks it already won. Then x hits 10, and 2ˣ lands on 1,024.\n\nAdding 100 every time gives you a line. Doubling every time gives you an exponential, and a growing exponential passes any line if you wait long enough.\n\nOn the SAT, \"increases by 100 each year\" means linear. \"Doubles\" or \"grows 5% each year\" means exponential.\n\nPart 2 is 2ˣ against its own inverse. Follow @samsonsatprep so you don't miss it.",
  "hashtags_instagram": [
@@ -15,5 +16,16 @@
   "#SATprep",
   "#exponential"
  ],
- "first_comment": "Who should 2ˣ fight after log? 👇"
+ "first_comment": "Who should 2ˣ fight after log? 👇",
+ "youtube": {
+  "title": "100x vs 2ˣ: who wins? (linear vs exponential on the SAT)",
+  "description": "100x is up 900 to 512 and thinks it already won. Then x hits 10, and 2ˣ lands on 1,024.\n\nOn the SAT, \"increases by 100 each year\" means linear. \"Doubles\" or \"grows 5% each year\" means exponential.",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#exponential"
+  ]
+ }
 }
