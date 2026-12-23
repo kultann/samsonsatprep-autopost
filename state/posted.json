@@ -5443,5 +5443,22 @@
       "id": "XAlsK_9vL3E",
       "related": "long-12_quadratics"
     }
+  },
+  "reel02_decoy": {
+    "facebook": {
+      "at": "2026-12-23T21:02:06+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/1675437686921761/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'co",
+      "id": "1675437686921761"
+    },
+    "instagram": {
+      "at": "2026-12-23T21:01:31+00:00",
+      "first_comment": "17983495470173580",
+      "id": "17968690545256476"
+    },
+    "youtube": {
+      "at": "2026-12-23T21:01:34+00:00",
+      "id": "6qwiXEpLD4Q",
+      "related": "long-01_every-sat-grammar-rule"
+    }
   }
 }
