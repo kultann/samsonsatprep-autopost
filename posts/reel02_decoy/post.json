@@ -1,0 +1,31 @@
+{
+ "id": "reel02_decoy",
+ "publish_at": "2026-12-23T15:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "The word right before the blank is not the subject.\n\nEverything between the two commas is extra, and it's there to make you match the verb to \"conferences.\" Take it out and you get \"The African Games Co-production Market promotes the growth.\" One market, so the verb is singular. Choice C.\n\nQuestion Bank ID: f4fd123c",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATreading",
+  "#SATtips"
+ ],
+ "first_comment": "Did you pick promote or promotes?",
+ "youtube": {
+  "title": "This SAT Grammar Question Hides the Subject",
+  "description": "Cross out the part between the commas, then match the verb to what's left.\n\nQuestion Bank ID: f4fd123c",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATreading",
+   "#SATtips"
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "reel01_vertex",
+ "publish_at": "2026-12-23T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "You can find this parabola's lowest point without expanding anything.\n\nEach bracket gives you a zero: 5 and 33. A parabola is symmetric, so the minimum sits exactly halfway between them. 5 + 33 is 38, and half of that is 19. Choice C.\n\nThis works any time the quadratic is already factored.\n\nQuestion Bank ID: d1b468f1",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "How long did it take you?",
+ "youtube": {
+  "title": "This SAT Parabola Question Takes 5 Seconds",
+  "description": "Find the zeros, then go halfway. The minimum of a factored quadratic is always in the middle of its two zeros.\n\nQuestion Bank ID: d1b468f1",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

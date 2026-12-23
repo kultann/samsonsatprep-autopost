@@ -1,0 +1,31 @@
+{
+ "id": "reel07_median",
+ "publish_at": "2026-12-25T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "The two middle numbers in this list are the wrong answer.\n\nThey're both 4, and 4 is choice A. But the list isn't in order. Sort it first: 4, 4, 4, 5, 5, 6, 10, 18. The middle two are both 5, so the median is 5. Choice B.\n\nQuestion Bank ID: a5b069b4",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you sort first?",
+ "youtube": {
+  "title": "The Median Trap on the SAT",
+  "description": "Sort the list before you look for the middle.\n\nQuestion Bank ID: a5b069b4",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

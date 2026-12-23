@@ -1,0 +1,31 @@
+{
+ "id": "reel03_dividex",
+ "publish_at": "2026-12-23T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Dividing both sides by x makes a real answer disappear.\n\nIf you cancel the x here, you get −49 = −98 and it looks like there's no solution. But x could be 0, and 0 works on both sides. Move everything to one side instead and you get 49x = 0. That's exactly one solution, choice B.\n\nQuestion Bank ID: 0393ba15",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Who said zero solutions? Be honest.",
+ "youtube": {
+  "title": "Never Divide by x on the SAT",
+  "description": "Dividing both sides by x throws away x = 0. Move everything to one side instead.\n\nQuestion Bank ID: 0393ba15",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}
