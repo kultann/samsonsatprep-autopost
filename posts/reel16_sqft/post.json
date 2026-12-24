@@ -1,0 +1,31 @@
+{
+ "id": "reel16_sqft",
+ "publish_at": "2026-12-25T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "1 square foot isn't 12 square inches, and choice C is waiting for you to think it is.\n\nA square foot is 12 inches across and 12 inches down, so it holds 144 square inches. 3,168 ÷ 144 = 22 square feet. Choice A.\n\nDivide by 12 and you get 264, the trap.\n\nQuestion Bank ID: 1b96c116",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "22 or 264?",
+ "youtube": {
+  "title": "1 Square Foot Isn't 12 Square Inches (SAT Trap)",
+  "description": "A square foot is 12 by 12, so it's 144 square inches. Square the conversion when the units are squared.\n\nQuestion Bank ID: 1b96c116",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

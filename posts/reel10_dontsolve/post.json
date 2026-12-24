@@ -1,0 +1,31 @@
+{
+ "id": "reel10_dontsolve",
+ "publish_at": "2026-12-26T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Don't solve this quadratic. The question never asks for the solutions.\n\nIt asks for their sum, and the sum of the solutions is −b/a. In x² − 40x − 10 = 0, b is −40 and a is 1, so the sum is 40. Choice D.\n\nWhy it works: one solution adds the square root and the other subtracts it. When you add the two, the roots cancel.\n\nQuestion Bank ID: ff2e5c76",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you start solving it?",
+ "youtube": {
+  "title": "Don't Solve This SAT Quadratic",
+  "description": "For the sum of the solutions, use −b/a. No quadratic formula needed.\n\nQuestion Bank ID: ff2e5c76",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

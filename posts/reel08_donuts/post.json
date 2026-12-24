@@ -1,0 +1,31 @@
+{
+ "id": "reel08_donuts",
+ "publish_at": "2026-12-25T15:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "\"The box of donuts are gone.\" One word in this text started a war, and she was wrong.\n\nThe subject is \"box,\" not \"donuts.\" Cross out \"of donuts\" and the sentence reads \"The box is gone.\" It's one box, so the verb is \"is.\"\n\nThe SAT likes to put a plural noun right before the blank so the plural verb sounds right.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATwriting",
+  "#grammar"
+ ],
+ "first_comment": "Be honest, would you have texted \"are\"?",
+ "youtube": {
+  "title": "One Word Started a War: \"Are\" or \"Is\"?",
+  "description": "The subject is \"box,\" not \"donuts.\" Cross out the \"of\" phrase and read the sentence again.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATwriting",
+   "#grammar"
+  ]
+ }
+}

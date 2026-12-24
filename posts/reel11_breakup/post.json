@@ -1,0 +1,31 @@
+{
+ "id": "reel11_breakup",
+ "publish_at": "2026-12-26T15:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "He broke up with her using a semicolon, and the worst part is that he used it right.\n\n\"We need to talk; it's over.\" A semicolon needs a full sentence on both sides. \"We need to talk\" stands alone. \"It's over\" stands alone too.\n\nIf you could put a period there, a semicolon works in the same spot.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATwriting",
+  "#grammar"
+ ],
+ "first_comment": "Would you rather get dumped with a period or a semicolon?",
+ "youtube": {
+  "title": "He Broke Up With Her Using a Semicolon",
+  "description": "A semicolon needs a full sentence on both sides. If a period works there, a semicolon can too.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATwriting",
+   "#grammar"
+  ]
+ }
+}
