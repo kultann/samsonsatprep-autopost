@@ -5551,5 +5551,22 @@
       "at": "2026-12-24T21:01:57+00:00",
       "id": "6F6r1JIXfO0"
     }
+  },
+  "reel06_lastwords": {
+    "facebook": {
+      "at": "2026-12-25T02:02:16+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/29564424533214615/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'c",
+      "id": "29564424533214615"
+    },
+    "instagram": {
+      "at": "2026-12-25T02:01:41+00:00",
+      "first_comment": "18121870514117942",
+      "id": "18019561892984394"
+    },
+    "youtube": {
+      "at": "2026-12-25T02:01:45+00:00",
+      "id": "DkDwmt_6hvk",
+      "related": "long-01_every-sat-grammar-rule"
+    }
   }
 }
