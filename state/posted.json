@@ -5603,5 +5603,21 @@
       "id": "4lQPPuUbgrw",
       "related": "long-22_statistics"
     }
+  },
+  "reel08_donuts": {
+    "facebook": {
+      "at": "2026-12-25T21:01:59+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/4374563706168607/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'co",
+      "id": "4374563706168607"
+    },
+    "instagram": {
+      "at": "2026-12-25T21:01:27+00:00",
+      "first_comment": "18079064870768998",
+      "id": "18031682507951529"
+    },
+    "youtube": {
+      "at": "2026-12-25T21:01:30+00:00",
+      "id": "F7RN715VO2k"
+    }
   }
 }
