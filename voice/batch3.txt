@@ -1,0 +1,116 @@
+v33_1_intro: Seven expressions. One choice always looks equivalent, and it isn't.
+v33_1_q: Question one. Two x minus five, squared. What is it equal to?
+v33_1_trap: Square each piece, and you get choice B. Trap. You lost the middle.
+v33_1_do: Squared means times itself. So draw the box. Four x squared. Then negative ten x, twice. Then twenty five.
+v33_1_ans: Two of those make negative twenty x. Choice D.
+v33_2_q: Question two. x squared minus y squared is forty eight. x plus y is twelve. What's x minus y?
+v33_2_trap: Subtract, and you get thirty six. Trap. That's not what subtracting does here.
+v33_2_do: x squared minus y squared always splits in two. x plus y, times x minus y.
+v33_2_ans: So twelve times something is forty eight. It's four. Choice A. You never even need x.
+v33_3_q: Question three. Four to the x equals eight to the tenth. What's x?
+v33_3_trap: Eight is double four, so x is twenty? Trap. Exponents don't work like that.
+v33_3_do: Turn both into twos. Four is two twos. Eight is three twos.
+v33_3_ans: So two x equals thirty. x is fifteen. Choice B. Different bases? Find the one they share.
+v33_4_q: Question four. This fraction looks awful. What does it simplify to?
+v33_4_trap: Cross out the x squareds, and you get choice A. Trap. You can't cancel pieces that are being added or subtracted.
+v33_4_do: Factor first. The top is x plus three, times x minus three. The bottom is x minus three, twice.
+v33_4_ans: Now cancel one x minus three. Choice B.
+v33_5_q: Question five. x to the two thirds, times root x. What's the exponent?
+v33_5_trap: Multiply two thirds and one half, and you get one third. Trap. Multiplying powers means you add.
+v33_5_do: Root x is x to the one half. Two thirds plus one half is four sixths plus three sixths.
+v33_5_ans: Seven sixths. Choice C.
+v33_6_q: Question six. This works for every x. What's b?
+v33_6_do: Look at the ends first. a times negative four is negative twenty. So a is five.
+v33_6_trap: And five is choice C. Stop. That's a. The question wants b.
+v33_6_ans: The middle is negative twelve x plus five x. Negative seven. Choice B.
+v33_7_q: Last one. Add these two fractions.
+v33_7_trap: Add the tops, add the bottoms, choice A. Trap. Fractions never work that way.
+v33_7_do: Here's a fast check. Make x equal one. One over one, plus one over three, is four thirds.
+v33_7_ans: Now put one into each choice. Only C gives four thirds. Choice C. Not sure? Plug in a number.
+v34_1_intro: Seven graphs. Your first look at every one of them is going to lie to you.
+v34_1_q: Question one. The vertex of f is at three, one. g is f of x plus two. Where does the vertex go?
+v34_1_trap: Plus two means go right? Trap. That's choice C, and it's backwards.
+v34_1_do: Inside the parentheses, everything is flipped. Plus two moves left two.
+v34_1_ans: Three minus two is one. The vertex is one, one. Choice A.
+v34_2_q: Question two. Here's the graph of f. How many solutions does f of x equals two have?
+v34_2_trap: The curve crosses the x axis three times. So three? Trap. That's f of x equals zero.
+v34_2_do: f of x equals two means the height is two. So draw a line at height two, and count where they meet.
+v34_2_ans: It touches here, and it crosses here. Two. Choice B.
+v34_3_q: Question three. Where does this graph hit the y axis?
+v34_3_trap: Negative one times three is negative three. Choice B. Trap. Somebody forgot the two in front.
+v34_3_do: On the y axis, x is zero. So plug in zero, everywhere. Two, times negative one, times three.
+v34_3_ans: Negative six. Choice A. Zero in, every number counts.
+v34_4_q: Question four. An exponential this time. What's the y intercept?
+v34_4_trap: The number in front is always the start, right? Five? Trap. Not when something is added at the end.
+v34_4_do: Plug in zero. Two to the zero is one, so that part is five. Then add the three.
+v34_4_ans: Eight. Choice C. The three pushes the whole curve up.
+v34_5_q: Question five. What's the maximum value of this function?
+v34_5_do: It hits zero at two and ten. The top is right in the middle, at six.
+v34_5_trap: Six is choice A. Don't. Six is where the maximum happens. They want how high.
+v34_5_ans: So plug six back in. Four times four is sixteen. Choice C.
+v34_6_q: Question six. We know three values of p. Which one has to be a factor?
+v34_6_do: Factors come from zeros. The output is zero in only one place. At negative three.
+v34_6_trap: So x minus three? Trap. Put negative three into that, and you get negative six.
+v34_6_ans: You need something that turns into zero. x plus three. Choice B. The sign always flips.
+v34_7_q: Last one, and it's sneaky. The highest f ever gets is nine. g is negative two f plus one. What's the lowest g gets?
+v34_7_trap: Two times nine plus one is nineteen. Trap. The negative flips the graph upside down.
+v34_7_do: So the top of f turns into the bottom of g. Negative two times nine is negative eighteen. Then add one.
+v34_7_ans: Negative seventeen. Choice B.
+v35_1_intro: Seven scatterplot questions. Mix up the dot and the line, and you lose the point.
+v35_1_q: Question one. Here's the data, and here's the line of best fit. What does the line predict when x is four?
+v35_1_trap: There's a dot at fourteen. Trap. The dot is what really happened.
+v35_1_do: Predict means use the line. Go to four, and stop at the line. Two times four plus three.
+v35_1_ans: Eleven. Choice B. Predicted is the line. Actual is the dot.
+v35_2_q: Question two. Same plot. When x is six, what's actual minus predicted?
+v35_2_do: The dot is at twelve. The line, at six, is two times six plus three. Fifteen.
+v35_2_trap: They're three apart, and there's a three in the choices. Careful. Order matters.
+v35_2_ans: Twelve minus fifteen is negative three. Choice A. Below the line means negative.
+v35_3_q: Question three. The cost of a bike rental is four point five x plus twenty. What does the four point five mean?
+v35_3_trap: The starting cost? Trap. That's the twenty. It's what you pay at zero hours.
+v35_3_do: Four point five is stuck to x, so it happens once for every hour. Each hour adds four dollars and fifty cents.
+v35_3_ans: Cost per hour. Choice A. Next to x means per. Alone means start.
+v35_4_q: Question four. The line goes through these two points. What's the equation?
+v35_4_do: Up forty, over twenty. The slope is two.
+v35_4_trap: Now everyone grabs fifty and picks A. Trap. Fifty is the height at x equals ten, not at zero.
+v35_4_ans: Go back ten, and you drop twenty. It starts at thirty. Choice B.
+v35_5_q: Question five. How many points have an actual value that's greater than the prediction?
+v35_5_do: Greater than predicted just means the dot is above the line. So count them. One, two, three, four.
+v35_5_trap: And this one? It's sitting on the line. Count it, and you get five. Trap. Equal isn't greater.
+v35_5_ans: Four. Choice B.
+v35_6_q: Question six. These points go eighty, forty, twenty, ten. Which equation fits?
+v35_6_trap: It drops by forty, so eighty minus forty x? Trap. That line hits zero at the third point.
+v35_6_do: Look again. It isn't losing the same amount. It's losing half every time.
+v35_6_ans: Start at eighty, times one half, again and again. Choice C. Same amount is a line. Same percent is a curve.
+v35_7_q: Last one. x is years since twenty ten. y is the population, in thousands. What does it predict for twenty thirty?
+v35_7_do: Don't plug in twenty thirty. It's years since twenty ten, so x is twenty. One point five times twenty, plus twelve, is forty two.
+v35_7_trap: Forty two people? That's not a town. That's a birthday party. Read the units.
+v35_7_ans: In thousands. Forty two thousand. Choice B.
+v36_1_intro: Seven equations. Each one hides an answer that's fake, missing, or not what they asked for.
+v36_1_q: Question one. The absolute value of two x minus five is eleven. What's the sum of the solutions?
+v36_1_trap: Two x is sixteen, x is eight, done. Trap. That's only one of them.
+v36_1_do: Absolute value means there are two ways. It could be eleven, or negative eleven. So x is eight, or negative three.
+v36_1_ans: Add them. Eight minus three is five. Choice B.
+v36_2_q: Question two. x squared equals six x. How many solutions?
+v36_2_trap: Divide both sides by x, and x is six. One solution. Trap. You just threw one away.
+v36_2_do: Never divide by x. Move everything to one side, and factor. x, times x minus six, is zero.
+v36_2_ans: So x is six, or x is zero. Two solutions. Choice C.
+v36_3_q: Question three. A parabola and a flat line. How many times do they meet?
+v36_3_trap: A parabola has two sides, so two? Trap. Not always.
+v36_3_do: Set them equal. Subtract the three, and you get x squared minus four x plus four. That's x minus two, squared.
+v36_3_ans: Only x equals two works. They touch once. Choice B.
+v36_4_q: Question four. Solve for x.
+v36_4_do: Multiply everything by x minus three. You get x equals three plus two x minus six. So x is three.
+v36_4_trap: Three is right there, choice B. Now put it back in. The bottom turns into zero. Trap.
+v36_4_ans: You can't divide by zero, so three is fake. No solution. Choice D. Variable on the bottom? Always check.
+v36_5_q: Question five. This equation has exactly one solution. What's k?
+v36_5_do: One solution means it's a perfect square. Four squared is sixteen, so it's x plus four, squared.
+v36_5_trap: So k is four? Trap. Multiply it out.
+v36_5_ans: The middle is four x plus four x. Eight. Choice B.
+v36_6_q: Question six. A curve and a line. What's the greatest y where they meet?
+v36_6_do: Set them equal. x squared minus x minus six is zero. x is three, or negative two.
+v36_6_trap: Three is bigger, and it's choice A. Trap. That's x. They want y.
+v36_6_ans: Three squared is nine. Choice D.
+v36_7_q: Last one. It doesn't factor. What's the sum of the solutions?
+v36_7_trap: Twelve? Close, but trap. There's a two in front.
+v36_7_do: You don't even have to solve it. The sum is always negative b over a. Twelve over two.
+v36_7_ans: Six. Choice B. Two seconds, no quadratic formula.
