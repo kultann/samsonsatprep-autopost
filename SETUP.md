@@ -222,8 +222,8 @@ Because you're an admin of the app, these work for your own Page without App Rev
 
 ## 10. One question a day on Threads (15 min)
 
-Each day at the first run after 5 PM Central, the bot posts the next question from `threads/questions.json` as a text
-post on Threads. The list is a queue without dates. Only add questions Samson has approved.
+Each day at the first run after 5 PM Central, the bot posts the next question from `threads/questions.json` on
+Threads, tagged SAT. A question with `image` and `alt` goes out as an image from `threads/images/`. The list is a queue without dates. Only add questions Samson has approved.
 
 1. **developers.facebook.com** → **My Apps** → open the app the bot uses → **Use cases** → add **Access the Threads API**.
    If it isn't offered there, create a new app with that use case.

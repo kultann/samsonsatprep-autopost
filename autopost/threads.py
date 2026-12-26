@@ -1,7 +1,10 @@
-"""One text question a day on Threads (@samsonsatprep), from the list in threads/questions.json.
+"""One question a day on Threads (@samsonsatprep), from the list in threads/questions.json.
 
 Off unless the repo variable THREADS=1 (test = post one question once, then stop). Needs the secret
 THREADS_ACCESS_TOKEN (60 days, renewed every Monday by the refresh-ig-token workflow). See SETUP.md section 10.
+
+A question is {"id", "text"} plus, for an image post, "image" (a file in threads/images, served by GitHub Pages)
+and "alt" (what the image says). Every post gets the topic tag THREADS_TOPIC.
 
 The list is a queue: on each Central day, the first run inside THREADS_HOURS posts the next question that
 hasn't been posted. There are no dates, so a day without a run just moves the queue back a day.
@@ -65,9 +68,14 @@ def verify():
     return me
 
 
-def publish(text, tries=12, delay=5):
-    """Post text. Returns the new post's id."""
-    box = _call("POST", "me/threads", media_type="TEXT", text=text)["id"]
+def publish(q, tries=12, delay=5):
+    """Post a question. Returns the new post's id."""
+    if q.get("image"):
+        media = {"media_type": "IMAGE", "alt_text": q["alt"],
+                 "image_url": f"{config.PUBLIC_BASE_URL}/threads/images/{q['image']}"}
+    else:
+        media = {"media_type": "TEXT"}
+    box = _call("POST", "me/threads", text=q["text"], topic_tag=config.THREADS_TOPIC, **media)["id"]
     for _ in range(tries):
         status = _call("GET", box, fields="status,error_message")
         if status.get("status") == "FINISHED":
@@ -110,6 +118,11 @@ def errors(questions):
         seen.add(qid)
         if not text.strip() or len(text.encode()) > 500:   # Threads' limit is 500; bytes is the strict reading
             errs.append(f"{qid}: text must be 1 to 500 characters")
+        if q.get("image"):
+            if not (Path(config.THREADS_FILE).parent / "images" / q["image"]).exists():
+                errs.append(f"{qid}: threads/images/{q['image']} is missing")
+            if not q.get("alt"):
+                errs.append(f"{qid}: an image needs alt text")
     return errs
 
 
@@ -149,7 +162,7 @@ def run(now, state, save, cool, notify=None):
     at = now.isoformat(timespec="seconds")
     try:
         verify()
-        rec = {"id": publish(q["text"]), "at": at}
+        rec = {"id": publish(q), "at": at}
         print(f"POSTED {q['id']} -> threads ({rec['id']})")
         failed = 0
     except Unsure as e:

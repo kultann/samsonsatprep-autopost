@@ -37,6 +37,8 @@ def build(out, now=None):
         if in_window(pj, now):
             shutil.copytree(pj.parent, out / pj.parent)
             n += 1
+    if Path("threads/images").is_dir():   # Threads fetches question images by URL
+        shutil.copytree("threads/images", out / "threads" / "images")
     write_music_page(out, now)
     print(f"site: {n} posts in window")
     return n

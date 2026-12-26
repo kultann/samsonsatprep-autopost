@@ -635,7 +635,7 @@ def run(now=None):
     facebook_pass(posts, state, now)   # after Instagram/YouTube, never in their way (repo variable FB_PAGE)
     # long-form YouTube videos (longform/<id>/), off until the repo variable YT_LONGFORM=1
     failures += longform.run(now, state, tok, lambda s: None if config.DRY_RUN else save_state(s), cool=cool)
-    # one text question a day on Threads, off until the repo variable THREADS=1
+    # one question a day on Threads, off until the repo variable THREADS=1
     failures += threads.run(now, state, save_state, cool, notify=notify)
     if not config.DRY_RUN and json.dumps(cool, sort_keys=True) != cool_before:
         save_cooldowns(cool)

@@ -135,9 +135,28 @@ class ThreadsTest(unittest.TestCase):
         failed, api, _ = self.go()
         self.assertEqual((failed, api.calls), (1, []))
 
+    def test_text_and_image_posts_are_tagged(self):
+        (self.file.parent / "images").mkdir()
+        (self.file.parent / "images" / "q2.jpg").write_bytes(b"x")
+        self.file.write_text(json.dumps([{"id": "q1", "text": "one?"},
+                                         {"id": "q2", "text": "two?", "image": "q2.jpg", "alt": "a card"}]))
+        with mock.patch.object(config, "PUBLIC_BASE_URL", "https://x.io/r"):
+            sent = [self.go(FIVE_PM + timedelta(days=d))[1].calls[1][2] for d in (0, 1)]
+        self.assertEqual([s["topic_tag"] for s in sent], ["SAT", "SAT"])
+        self.assertEqual(sent[0]["media_type"], "TEXT")
+        self.assertNotIn("image_url", sent[0])
+        self.assertEqual((sent[1]["media_type"], sent[1]["image_url"], sent[1]["alt_text"]),
+                         ("IMAGE", "https://x.io/r/threads/images/q2.jpg", "a card"))
+
+    def test_missing_image_posts_nothing(self):
+        self.file.write_text(json.dumps([{"id": "q1", "text": "one?", "image": "no.jpg", "alt": "a"}]))
+        failed, api, _ = self.go()
+        self.assertEqual((failed, api.calls), (1, []))
+
     def test_real_list_is_valid(self):
         real = Path(__file__).resolve().parent.parent / "threads" / "questions.json"
-        self.assertEqual(threads.errors(json.loads(real.read_text())), [])
+        with mock.patch.object(config, "THREADS_FILE", str(real)):
+            self.assertEqual(threads.errors(threads.load()), [])
 
 
 if __name__ == "__main__":

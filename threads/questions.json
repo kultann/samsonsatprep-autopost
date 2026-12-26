@@ -1,16 +1,16 @@
 [
   {"id": "th-001-hoodie", "text": "a hoodie goes up 20%, then goes on sale for 20% off. is it back to the original price? yes or no"},
-  {"id": "th-002-each-has", "text": "\"each of the students have a laptop\" or \"each of the students has a laptop\"? no googling"},
+  {"id": "th-002-each-has", "text": "no googling", "alt": "Two sentences to choose from: Each of the students have a laptop, or Each of the students has a laptop.", "image": "th-002-each-has.jpg"},
   {"id": "th-003-average", "text": "the average of 5 numbers is 12. take one number out and the average drops to 10. what number did you take out?"},
-  {"id": "th-004-x-squared", "text": "x² = 49. how many answers does x have?"},
+  {"id": "th-004-x-squared", "text": "how many answers does x have?", "alt": "x squared equals 49. How many answers does x have?", "image": "th-004-x-squared.jpg"},
   {"id": "th-005-you-and-me", "text": "\"between you and me\" or \"between you and I\"?"},
-  {"id": "th-006-slope", "text": "a line goes through (0, 3) and (2, 11). what's the slope? no paper"},
+  {"id": "th-006-slope", "text": "what's the slope? no paper", "alt": "A line on a graph passing through (0, 3) and (2, 11). What's the slope?", "image": "th-006-slope.jpg"},
   {"id": "th-007-average-speed", "text": "you drive 60 miles at 30 mph, then drive back at 60 mph. what's your average speed for the whole trip? (it's not 45)"},
-  {"id": "th-008-however", "text": "which one is right?\n\nA) i studied all night, however, i still failed.\nB) i studied all night; however, i still failed."},
+  {"id": "th-008-however", "text": "which one is right?", "alt": "A: I studied all night, however, I still failed. The word however has a comma before and after it. B: I studied all night; however, I still failed. A semicolon comes before however.", "image": "th-008-however.jpg"},
   {"id": "th-009-powers", "text": "2^10 + 2^10 = ?\n\nA) 2^11\nB) 2^20\nC) 4^10\nD) 4^20"},
-  {"id": "th-010-novel", "text": "in \"a novel approach,\" what does novel mean?\n\nA) like a book\nB) new\nC) long\nD) fictional"},
+  {"id": "th-010-novel", "text": "what does novel mean here?", "alt": "In the phrase a novel approach, what does novel mean? A: like a book. B: new. C: long. D: fictional.", "image": "th-010-novel.jpg"},
   {"id": "th-011-jacket", "text": "an $80 jacket is 25% off, then you pay 10% tax. what's the total?"},
-  {"id": "th-012-solutions", "text": "how many solutions does 2(x + 3) = 2x + 6 have? zero, one, or infinite"},
+  {"id": "th-012-solutions", "text": "zero, one, or infinite?", "alt": "How many solutions does 2(x + 3) = 2x + 6 have? Zero, one, or infinite.", "image": "th-012-solutions.jpg"},
   {"id": "th-013-its", "text": "\"the dog wagged its tail\" or \"the dog wagged it's tail\"?"},
-  {"id": "th-014-xy", "text": "x + y = 10 and x - y = 4. what's xy?"}
+  {"id": "th-014-xy", "text": "what's xy?", "alt": "x + y = 10 and x - y = 4. What is xy?", "image": "th-014-xy.jpg"}
 ]
