@@ -1,0 +1,31 @@
+{
+ "id": "reel22_brother",
+ "publish_at": "2026-12-29T15:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Two commas erased her brother, and he was in the chat.\n\n\"My brother, who can drive, is picking us up.\" The commas say \"who can drive\" is extra, so \"my brother\" can only mean one person. She has two.\n\nTake the commas out and \"who can drive\" tells you which brother she means.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATwriting",
+  "#grammar"
+ ],
+ "first_comment": "Which sibling would you erase?",
+ "youtube": {
+  "title": "Two Commas Erased Her Brother",
+  "description": "Commas around a description mean it's extra. No commas mean you need it to know which one.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATwriting",
+   "#grammar"
+  ]
+ }
+}
