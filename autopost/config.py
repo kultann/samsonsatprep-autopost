@@ -87,7 +87,7 @@ TIKTOK_AUTO_MUSIC = (os.environ.get("TIKTOK_AUTO_MUSIC", "") or "0") == "1"
 # Facebook Page Reels (Samson, 2026-10-17): every Reel that goes to Instagram also goes to the "Samsonsatprep" Page
 # as a Reel, with the same caption. Only a Page access token is used, so nothing can reach the personal profile.
 # Repo variable FB_PAGE: 0 = off (default), test = post one reel once and log it, 1 = every reel posted to Instagram
-# from then on. Secrets FB_PAGE_ID / FB_PAGE_TOKEN. See SETUP.md section 9.
+# from then on. Slide posts (carousels/images) go too, as one photo post (Samson, 2026-12-26). Secrets FB_PAGE_ID / FB_PAGE_TOKEN. See SETUP.md section 9.
 FB_PAGE = (os.environ.get("FB_PAGE", "") or "0").strip().lower()
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
 FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN", "").strip()
