@@ -1,4 +1,6 @@
-"""Publish a Reel to the Facebook Page (never a personal profile) with the Page Reels API.
+"""Publish Reels and photo posts to the Facebook Page (never a personal profile).
+
+Photo posts: see publish_photos. Reels use the Page Reels API:
 
 Flow (developers.facebook.com/docs/video-api/guides/reels-publishing, Graph API v26.0):
   1. POST graph.facebook.com/{page-id}/video_reels  upload_phase=start           -> video_id
@@ -11,6 +13,7 @@ pages_manage_posts). A System User token is swapped at runtime for the Page toke
 so every post is made as the Page and nothing can reach a personal profile. Tokens only travel in the Authorization
 header, never in a URL, and error messages are scrubbed, so they can't end up in the Actions log.
 """
+import json
 import time
 
 import requests
@@ -129,6 +132,36 @@ def publish_reel(path, caption, wait_s=300):
         time.sleep(10)
     print(f"WARN facebook video {vid}: still processing after {wait_s}s (published request accepted)")
     return vid
+
+
+def post_url(post_id):
+    return f"https://www.facebook.com/{post_id}"
+
+
+def publish_photos(urls, caption):
+    """Publish JPEGs (public URLs, in order) as one photo post on the Page. Returns the post id.
+
+    Each photo is uploaded unpublished (POST /{page-id}/photos published=false), then one POST /{page-id}/feed with
+    attached_media makes the visible post. If an upload fails, nothing has appeared on the Page.
+    """
+    if config.DRY_RUN:
+        print(f"[dry-run] Facebook would publish {len(urls)} photo(s)")
+        return "dry-run"
+    if not ready():
+        raise FacebookError("FB_PAGE_ID or FB_PAGE_TOKEN missing")
+    page = config.FB_PAGE_ID
+    photos = []
+    for url in urls:
+        r = _call("POST", f"{config.FB_GRAPH}/{page}/photos", data={"url": url, "published": "false"}, headers=_headers())
+        if not r.get("id"):
+            raise FacebookError(f"photo upload gave no id: {_scrub(r)}")
+        photos.append(r["id"])
+    data = {"message": caption}
+    data.update({f"attached_media[{i}]": json.dumps({"media_fbid": pid}) for i, pid in enumerate(photos)})
+    post = _call("POST", f"{config.FB_GRAPH}/{page}/feed", data=data, headers=_headers())
+    if not post.get("id"):
+        raise FacebookError(f"publish gave no post id: {_scrub(post)}")
+    return post["id"]
 
 
 def comment(object_id, message):

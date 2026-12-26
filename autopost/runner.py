@@ -1,7 +1,8 @@
 """Post everything that's due.
 
 Each post lives in posts/<id>/ with a post.json and its media.
-- carousel / image: JPEG slides -> Instagram + TikTok (photo mode)
+- carousel / image: JPEG slides -> Instagram + TikTok (photo mode), and (repo variable FB_PAGE) the same
+  slides as one photo post on the Facebook Page once they're on Instagram
 - short: one vertical MP4 -> Instagram Reels, TikTok video, YouTube Shorts, and (repo variable FB_PAGE)
   the same Reel on the Facebook Page once it's on Instagram
 A post is due when publish_at <= now and it isn't recorded in state/posted.json
@@ -396,17 +397,18 @@ def first_comment(p, platform, media_id, rec):
         print(f"WARN first comment {p['id']} -> {platform} failed: {err}")
 
 
-FB_KEY = "_facebook"   # state: {"since": when FB_PAGE=1 began, "test": {post, id, at}, "tries": {post id: failures}}
+FB_KEY = "_facebook"   # state: {"since": when FB_PAGE=1 began, "feed_since": same for slide posts,
+                       #         "test": {post, id, at}, "tries": {post id: failures}}
 FB_ON = ("1", "true", "yes", "on")
 
 
 def fb_candidates(posts, state):
-    """Reels already live on Instagram that aren't on the Facebook Page yet, newest Instagram post first."""
+    """Posts already live on Instagram that aren't on the Facebook Page yet, newest Instagram post first."""
     out = []
     for p in posts:
         rec = state.get(p.get("id"), {})
         ig = rec.get("instagram") if isinstance(rec, dict) else None
-        if p.get("type") != "short" or "facebook" in rec or not isinstance(ig, dict) or not ig.get("at") \
+        if p.get("type") not in AUTO_TYPES or "facebook" in rec or not isinstance(ig, dict) or not ig.get("at") \
                 or ig.get("id") == "dry-run":
             continue
         out.append((datetime.fromisoformat(ig["at"]), p))
@@ -425,7 +427,7 @@ def fb_waiting(p, state):
 
 
 def facebook_pass(posts, state, now):
-    """Post Instagram Reels to the Facebook Page as Reels (same caption). Runs after Instagram/YouTube and can never
+    """Post what reached Instagram to the Facebook Page (same caption): Reels as Reels, slides as one photo post. Runs after Instagram/YouTube and can never
     hold them up: a failure is logged and retried on the next run; what's posted is recorded so nothing doubles."""
     mode = config.FB_PAGE
     if mode in ("0", "", "off", "false", "no"):
@@ -444,15 +446,20 @@ def facebook_pass(posts, state, now):
             print(f"FACEBOOK test already done: {t['post']} -> Page reel {t['id']} ({facebook.reel_url(t['id'])}). "
                   "Set FB_PAGE=1 to post every reel.")
             return
-        cands = cands[:1]          # the newest reel on Instagram, once
+        cands = [p for p in cands if p["type"] == "short"][:1]          # the newest reel on Instagram, once
     else:
         if "since" not in meta:            # no backfill: only reels that reach Instagram from now on
             meta["since"] = now.isoformat(timespec="seconds")
             print(f"FACEBOOK on: every reel posted to Instagram from {meta['since']} also goes to the Page")
             if not config.DRY_RUN:
                 save_state(state)
-        since = meta["since"]
-        cands = [p for p in reversed(cands) if state[p["id"]]["instagram"]["at"] >= since]
+        if "feed_since" not in meta:       # slide posts joined later (2026-12-26): no backfill for them either
+            meta["feed_since"] = now.isoformat(timespec="seconds")
+            print(f"FACEBOOK slide posts on: those posted to Instagram from {meta['feed_since']} also go to the Page")
+            if not config.DRY_RUN:
+                save_state(state)
+        cands = [p for p in reversed(cands) if state[p["id"]]["instagram"]["at"]
+                 >= meta["since" if p["type"] == "short" else "feed_since"]]
     if not cands:
         return
     try:
@@ -472,14 +479,19 @@ def facebook_pass(posts, state, now):
             print(f"GIVEUP {p['id']} -> facebook after {n} failed tries (delete its _facebook.tries entry to retry)")
             continue
         try:
-            with local_video(p) as path:
-                vid = facebook.publish_reel(path, ig_caption(p))
+            if p["type"] == "short":
+                with local_video(p) as path:
+                    vid = facebook.publish_reel(path, ig_caption(p))
+                link = facebook.reel_url(vid)
+            else:
+                vid = facebook.publish_photos(public_urls(p), ig_caption(p))
+                link = facebook.post_url(vid)
             at = posted_time(now).isoformat(timespec="seconds")
             state[p["id"]]["facebook"] = {"id": vid, "at": at}
             first_comment(p, "facebook", vid, state[p["id"]]["facebook"])
             tries.pop(p["id"], None)
             done += 1
-            print(f"POSTED {p['id']} -> facebook ({vid}) {facebook.reel_url(vid)}")
+            print(f"POSTED {p['id']} -> facebook ({vid}) {link}")
             if mode == "test":
                 meta["test"] = {"post": p["id"], "id": vid, "at": at}
                 print("FACEBOOK test done. Check the Page, then set FB_PAGE=1 to post every reel.")

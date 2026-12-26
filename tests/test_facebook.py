@@ -68,6 +68,14 @@ class FakeFB:
         if url.endswith("/999/video_reels") and data.get("upload_phase") == "finish":
             assert data["video_state"] == "PUBLISHED" and data["video_id"] == "FBVID"
             return Resp({"success": True})
+        if url.endswith("/999/photos"):
+            assert data["published"] == "false"
+            self.photos = getattr(self, "photos", []) + [data["url"]]
+            if getattr(self, "fail_photo", None) == len(self.photos):
+                return Resp({"error": {"message": "bad image"}}, status=400)
+            return Resp({"id": f"PH{len(self.photos)}"})
+        if url.endswith("/999/feed"):
+            return Resp({"id": "999_77"})
         if url.endswith("/FBVID"):
             if self.publish_error:
                 return Resp({"status": {"processing_phase": {"status": "error", "error": {"message": self.publish_error}}}})
@@ -178,6 +186,64 @@ class FacebookTest(unittest.TestCase):
         self.assertIn("can't get Page 999's token", out)
         self.assertFalse([c for c in fake.calls if "video_reels" in c[1]])
         self.assertNotIn("facebook", self.state()[SHORT["id"]])
+
+    def add_carousel(self, ig_at):
+        p = {"id": "2026-10-14_slides", "publish_at": "2026-10-14T07:00:00-05:00", "type": "carousel",
+             "slides": ["s1.jpg", "s2.jpg", "s3.jpg"], "platforms": ["instagram"], "caption": "send this to a friend"}
+        d = Path(self.tmp) / "posts" / p["id"]
+        d.mkdir()
+        (d / "post.json").write_text(json.dumps(p))
+        for s in p["slides"]:
+            (d / s).write_bytes(b"x")
+        st = self.state()
+        st["_facebook"] = {"since": "2026-10-01T00:00:00+00:00", "feed_since": "2026-10-14T00:00:00+00:00"}
+        st[SHORT["id"]]["facebook"] = {"id": "old", "at": "2026-10-13T22:09:00+00:00"}
+        st[p["id"]] = {"instagram": ig_at}
+        self.state_file.write_text(json.dumps(st))
+        return p["id"]
+
+    def test_slides_go_to_the_page_as_one_post_in_order_and_once(self):
+        pid = self.add_carousel({"id": "IG", "at": "2026-10-14T09:00:00+00:00"})
+        fake = FakeFB(system_user=True)
+        r = self.runner("1", fake)
+        r.run(now=self.now)
+        self.assertEqual(self.state()[pid]["facebook"]["id"], "999_77")
+        self.assertEqual([u.rsplit("/", 1)[1] for u in fake.photos], ["s1.jpg", "s2.jpg", "s3.jpg"])
+        feed = [c[2] for c in fake.calls if c[1].endswith("/999/feed")]
+        self.assertEqual(feed, [{"message": "send this to a friend", "attached_media[0]": '{"media_fbid": "PH1"}',
+                                 "attached_media[1]": '{"media_fbid": "PH2"}',
+                                 "attached_media[2]": '{"media_fbid": "PH3"}'}])
+        n = len(fake.calls)
+        r.run(now=self.now)
+        self.assertEqual(len(fake.calls), n)
+
+    def test_old_and_skipped_slides_stay_off_the_page(self):
+        for ig in ({"id": "IG", "at": "2026-10-13T09:00:00+00:00"},
+                   {"skipped": "daily feed cap", "on": "2026-10-14T09:00:00+00:00"}):
+            with self.subTest(ig=ig):
+                pid = self.add_carousel(ig)
+                fake = FakeFB()
+                self.runner("1", fake).run(now=self.now)
+                self.assertEqual(fake.calls, [])
+                self.assertNotIn("facebook", self.state()[pid])
+                import shutil; shutil.rmtree(Path(self.tmp) / "posts" / pid)
+
+    def test_first_run_after_the_update_does_not_backfill_slides(self):
+        pid = self.add_carousel({"id": "IG", "at": "2026-10-14T09:00:00+00:00"})
+        st = self.state(); del st["_facebook"]["feed_since"]; self.state_file.write_text(json.dumps(st))
+        fake = FakeFB()
+        self.runner("1", fake).run(now=self.now)
+        self.assertEqual(fake.calls, [])
+        self.assertIn("feed_since", self.state()["_facebook"])
+        self.assertNotIn("facebook", self.state()[pid])
+
+    def test_failed_slide_upload_publishes_nothing_and_retries(self):
+        pid = self.add_carousel({"id": "IG", "at": "2026-10-14T09:00:00+00:00"})
+        fake = FakeFB(); fake.fail_photo = 2
+        r = self.runner("1", fake)
+        self.assertEqual(r.run(now=self.now), 0)
+        self.assertFalse([c for c in fake.calls if c[1].endswith("/feed")])
+        self.assertEqual(self.state()["_facebook"]["tries"][pid], 1)
 
 
 if __name__ == "__main__":

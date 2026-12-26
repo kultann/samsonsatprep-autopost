@@ -158,9 +158,10 @@ The bot uploads each long video from `longform/<id>/` (post.json + thumbnail + c
 - **YouTube pacing (Shorts + long videos together):** at least 45 minutes between any two YouTube uploads (`YT_MIN_GAP_MINUTES`), at most 10 in any 24 hours (`YT_MAX_PER_DAY`), and a `quotaExceeded` / `uploadLimitExceeded` error pauses YouTube for 12 hours (`YT_COOLDOWN_HOURS`; `rateLimitExceeded` pauses 1 hour). Held-back uploads just go out on a later run (log: `LATER`).
 - The results go in `state/posted.json` under each `long-...` id (`youtube`: video id, upload time, publish time).
 
-## 9. Reels on the Facebook Page (15 min)
+## 9. Reels and slide posts on the Facebook Page (15 min)
 
 Every Reel the bot posts to Instagram can also go to the **Samsonsatprep** Facebook Page as a Reel, with the same caption.
+Slide posts (carousels and images) go there too, as one photo post, whenever `FB_PAGE` is `1`.
 It uses only the Page's own access token, so nothing can ever post to your personal Facebook. Don't turn on the
 Accounts Center auto-share: it only offers the personal profile.
 
