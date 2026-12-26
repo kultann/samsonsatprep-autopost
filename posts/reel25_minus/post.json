@@ -1,0 +1,31 @@
+{
+ "id": "reel25_minus",
+ "publish_at": "2026-12-31T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "That minus sign is lying to you.\n\n−2x(x + 1)²(5 − x) has a minus out front, so it looks like both ends go down. But the x in (5 − x) is negative too. Two minuses cancel, the leading term is +2x⁴, and both ends go up.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you say down?",
+ "youtube": {
+  "title": "That Minus Sign Is Lying to You",
+  "description": "Multiply the x parts of every factor to get the leading term. Here (−2x)(x²)(−x) = +2x⁴, so both ends go up.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

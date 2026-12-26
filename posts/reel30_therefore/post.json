@@ -1,0 +1,31 @@
+{
+ "id": "reel30_therefore",
+ "publish_at": "2027-01-01T15:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "The wrong word cost her a car.\n\n\"I failed my test. Therefore, I deserve a car.\" Therefore means the first part caused the second, so she just said failing is why she earned it. She meant \"nevertheless,\" for when the second part is a surprise.\n\nMom said therefore, walk.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATwriting",
+  "#grammar"
+ ],
+ "first_comment": "Would your mom have said yes?",
+ "youtube": {
+  "title": "The Wrong Word Cost Her a Car",
+  "description": "Therefore: the first part caused the second. Nevertheless: the second part is a surprise after the first.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATwriting",
+   "#grammar"
+  ]
+ }
+}

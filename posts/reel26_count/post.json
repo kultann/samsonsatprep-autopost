@@ -1,0 +1,31 @@
+{
+ "id": "reel26_count",
+ "publish_at": "2027-01-01T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Don't solve this equation. Count it.\n\n2ˣ = x + 2. You might spot that x = 2 works and stop there. Graph both sides and the curve crosses the line twice, once at x = 2 and once on the left near x = −1.7. That's 2 solutions.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you stop at 1?",
+ "youtube": {
+  "title": "Don't Solve This Equation. Count It.",
+  "description": "When a question asks how many solutions, graph both sides and count the crossings.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

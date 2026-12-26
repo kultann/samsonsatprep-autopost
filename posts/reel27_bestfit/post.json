@@ -1,0 +1,31 @@
+{
+ "id": "reel27_bestfit",
+ "publish_at": "2027-01-02T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "The line of best fit is wrong about this dot.\n\ny = 2x + 10 predicts 50 when x is 20. The real point sits at 44. Actual minus predicted is 44 − 50 = −6, and that's the residual. The line guessed 6 too high.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Would you have said 6 or −6?",
+ "youtube": {
+  "title": "The Line of Best Fit Is Wrong About This Dot",
+  "description": "The line gives the prediction, the dot gives what really happened. Residual = actual − predicted.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

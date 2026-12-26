@@ -1,0 +1,31 @@
+{
+ "id": "reel28_middlerow",
+ "publish_at": "2027-01-03T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "The middle row isn't the median.\n\nThe table has 5 rows, but it's about 21 students, so you want student number 11. Nine students have 0 pets and six more have 1, which already takes you past 11. The median is 1, not 2.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you say 2?",
+ "youtube": {
+  "title": "The Middle Row Isn't the Median (SAT Trap)",
+  "description": "In a frequency table, count the people, not the rows. With 21 students, the median is student 11.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

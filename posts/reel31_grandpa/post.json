@@ -1,0 +1,31 @@
+{
+ "id": "reel31_grandpa",
+ "publish_at": "2027-01-02T15:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "One verb killed her grandpa. He's fine, he's eating pizza.\n\n\"My grandpa loved pizza\" sounds like it's over. He still does, so it's \"my grandpa loves pizza.\" Check when it's happening before you pick the verb.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATwriting",
+  "#grammar"
+ ],
+ "first_comment": "What does your grandpa love?",
+ "youtube": {
+  "title": "One Verb Killed Her Grandpa",
+  "description": "Past tense says it's over. If it's still true, use the present: loves.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATwriting",
+   "#grammar"
+  ]
+ }
+}

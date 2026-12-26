@@ -1,0 +1,31 @@
+{
+ "id": "reel24_desmos",
+ "publish_at": "2026-12-30T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "This one typo breaks Desmos.\n\nYou want half of x, so you type 1/2x. Desmos leaves the x on the bottom of the fraction and graphs 1 over 2x instead. You wanted a line and you got a curve.\n\nType 1/2, press the right arrow to get out of the fraction, then type x.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Has Desmos done this to you?",
+ "youtube": {
+  "title": "This One Typo Breaks Desmos (SAT Math)",
+  "description": "After you type a fraction in Desmos, press the right arrow before the x. Otherwise the x stays in the denominator.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

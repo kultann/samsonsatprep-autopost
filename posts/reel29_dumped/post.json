@@ -1,0 +1,31 @@
+{
+ "id": "reel29_dumped",
+ "publish_at": "2026-12-31T15:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "One text, and nobody knows who got dumped.\n\n\"Jess told Emma she got dumped.\" Is \"she\" Jess or Emma? It could be either one, so the sentence is broken. Say the name: \"Jess told Emma that Jess got dumped.\"\n\nIt sounds clunky, but now everybody knows who to text.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATwriting",
+  "#grammar"
+ ],
+ "first_comment": "Who did you think it was?",
+ "youtube": {
+  "title": "One Text and Nobody Knows Who Got Dumped",
+  "description": "If a pronoun could point to two people, replace it with the name.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATwriting",
+   "#grammar"
+  ]
+ }
+}
