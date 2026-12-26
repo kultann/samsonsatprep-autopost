@@ -26,5 +26,7 @@
   "notify_subscribers": true,
   "source": "youtube/26_review-practice-test",
   "thumbnail": "thumbnail.png",
-  "captions": "captions.srt"
+  "captions": "captions.srt",
+  "manual": true,
+  "paused": "2026-12-26: old style, paused by Samson while long videos are remade. Remove both keys to resume."
 }
