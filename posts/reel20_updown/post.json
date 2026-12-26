@@ -1,0 +1,31 @@
+{
+ "id": "reel20_updown",
+ "publish_at": "2026-12-29T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Up 30%, then down 20%, isn't up 10%.\n\nA $100 jacket goes up 30% to $130. The 20% off comes out of $130, not $100, so you lose $26 and pay $104. That's only 4% more than where it started.\n\nOne line: 100 × 1.3 × 0.8 = 104.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you say $110?",
+ "youtube": {
+  "title": "Up 30%, Down 20% Isn't Up 10%",
+  "description": "Percents in a row multiply. 1.3 × 0.8 = 1.04, so the price ends up 4% higher, not 10%.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

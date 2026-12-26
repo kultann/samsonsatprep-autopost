@@ -1,0 +1,31 @@
+{
+ "id": "reel19_mirrored",
+ "publish_at": "2026-12-28T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Don't solve for x or y. The question only wants x + y.\n\n7x + 2y = 31 and 2x + 7y = 23. The 7 and the 2 trade places, so add the equations: 9x + 9y = 54. Divide by 9 and x + y = 6.\n\nSolve it the long way and you get x = 3.8 and y = 2.2, which still add to 6.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "How many steps did you take?",
+ "youtube": {
+  "title": "Don't Solve for x or y",
+  "description": "When the numbers in front of x and y trade places, add the two equations and divide. 9x + 9y = 54, so x + y = 6.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

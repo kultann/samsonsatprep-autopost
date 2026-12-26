@@ -1,0 +1,31 @@
+{
+ "id": "reel18_rod",
+ "publish_at": "2026-12-27T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "The longest rod isn't on the floor.\n\nThe box is 3 by 6 by 2. Lay the rod corner to corner on the floor and you get about 6.7. Tilt it up to the opposite top corner and it gets longer.\n\nSquare all three sides and add: 9 + 36 + 4 = 49. The square root is 7.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you forget the box has a height?",
+ "youtube": {
+  "title": "The Longest Rod Isn't on the Floor",
+  "description": "Longest line in a box: square all three sides, add them, and take the square root. Here √(9 + 36 + 4) = 7.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

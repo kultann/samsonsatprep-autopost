@@ -1,0 +1,31 @@
+{
+ "id": "reel17_fofa",
+ "publish_at": "2026-12-26T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "f(a) isn't a, and choice A is there for anyone who thinks it is.\n\nf(x) = (x + 15) / 5 and f(a) = 10. The 10 already came out of the function, so don't plug it back in. Set the whole thing equal to 10: a + 15 = 50, so a = 35. Choice C.\n\nPut 10 in for x and you get 5, the trap.\n\nQuestion Bank ID: 0cadb20e",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you plug in the 10?",
+ "youtube": {
+  "title": "f(a) Isn't a (SAT Function Trap)",
+  "description": "f(a) is the output and a is the input. Set the function equal to the output, then solve for a.\n\nQuestion Bank ID: 0cadb20e",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}
