@@ -1,0 +1,235 @@
+v26_1_intro | en-US-Adam:DragonHDLatestNeural | - | Stop taking practice tests, until you know why you miss questions.
+v26_1_q | en-US-Adam:DragonHDLatestNeural | - | Mistake one. Three x plus seven is twenty two. They picked five. What went wrong?
+v26_1_trap | en-US-Adam:DragonHDLatestNeural | - | Careless? No. The algebra is perfect. x really is five.
+v26_1_do | en-US-Adam:DragonHDLatestNeural | - | But look at the question. It asked for three x. That's fifteen.
+v26_1_ans | en-US-Adam:DragonHDLatestNeural | - | So they misread it. Choice B. The fix is not more algebra. It's circling what they ask for.
+v26_2_q | en-US-Adam:DragonHDLatestNeural | - | Mistake two. They forgot to multiply the four. But they got four just like it right.
+v26_2_trap | en-US-Adam:DragonHDLatestNeural | - | So don't go rewatch a whole lesson. They already know this.
+v26_2_ans | en-US-Adam:DragonHDLatestNeural | - | It's a careless slip. Choice C.
+v26_2_do | en-US-Adam:DragonHDLatestNeural | - | The fix is one habit. Plug your answer back in. Seven doesn't work. Nine does.
+v26_3_q | en-US-Adam:DragonHDLatestNeural | - | Mistake three. A circle question. They left it blank, and wrote, no idea.
+v26_3_trap | en-US-Adam:DragonHDLatestNeural | - | More time wouldn't help. They've never seen how to do this.
+v26_3_ans | en-US-Adam:DragonHDLatestNeural | - | That's a real gap. Choice A. This is the only kind that needs a lesson.
+v26_3_do | en-US-Adam:DragonHDLatestNeural | - | Learn that one skill, do five more like it, and move on. For this one, complete the square. The radius is four.
+v26_4_q | en-US-Adam:DragonHDLatestNeural | - | Mistake four. Nine minutes on question eight. Then four blanks at the end. At home, they got all four right.
+v26_4_trap | en-US-Adam:DragonHDLatestNeural | - | They don't have a math problem. They know how to do every one of those.
+v26_4_ans | en-US-Adam:DragonHDLatestNeural | - | They ran out of time. Choice D.
+v26_4_do | en-US-Adam:DragonHDLatestNeural | - | The fix is a limit. About two minutes, then guess, flag it, and go. One hard question is worth the same as one easy one.
+v26_5_q | en-US-Adam:DragonHDLatestNeural | - | Number five is the sneaky one. They got it right. But they guessed between two choices. Does it count?
+v26_5_trap | en-US-Adam:DragonHDLatestNeural | - | A right answer looks fine on the score report. That's exactly the problem.
+v26_5_do | en-US-Adam:DragonHDLatestNeural | - | Next time, that same guess can go the other way.
+v26_5_ans | en-US-Adam:DragonHDLatestNeural | - | So yes. Choice B. A lucky guess is a miss that hasn't happened yet.
+v26_6_q | en-US-Adam:DragonHDLatestNeural | - | Last one, and it matters most. You're looking at a question you missed. What do you do first?
+v26_6_trap | en-US-Adam:DragonHDLatestNeural | - | Most people read the explanation. It makes sense, they nod, and two weeks later, they miss it again.
+v26_6_do | en-US-Adam:DragonHDLatestNeural | - | Reading a solution isn't solving it. So cover it up, and try again with no clock.
+v26_6_ans | en-US-Adam:DragonHDLatestNeural | - | Redo it first. Choice C. Then do it again two days later. If you still can't, that's your next lesson.
+out8_score | en-US-Adam:DragonHDLatestNeural | - | So, which one is you? Put it in the comments.
+out8_bye | en-US-Adam:DragonHDLatestNeural | - | Then fix that one first, before your next practice test.
+v27_1_intro | en-US-Adam:DragonHDLatestNeural | - | A full SAT math module. Twenty two questions, easy to hard. Keep score.
+v27_1_q | en-US-Adam:DragonHDLatestNeural | - | Number one. What's five x plus three?
+v27_1_trap | en-US-Adam:DragonHDLatestNeural | - | x is five, but nobody asked for x.
+v27_1_do | en-US-Adam:DragonHDLatestNeural | - | Five x is twenty five. Add three.
+v27_1_ans | en-US-Adam:DragonHDLatestNeural | - | Twenty eight. D.
+v27_2_q | en-US-Adam:DragonHDLatestNeural | - | Number two. Where is this line when x is ten?
+v27_2_trap | en-US-Adam:DragonHDLatestNeural | - | The slope is three, so thirty? You forgot the start.
+v27_2_do | en-US-Adam:DragonHDLatestNeural | - | It starts at four. Three times ten, plus four.
+v27_2_ans | en-US-Adam:DragonHDLatestNeural | - | Thirty four. B.
+v27_3_q | en-US-Adam:DragonHDLatestNeural | - | Number three. Down twenty percent, then up twenty percent.
+v27_3_trap | en-US-Adam:DragonHDLatestNeural | - | Back to fifty? No. The second twenty percent is taken from a smaller number.
+v27_3_do | en-US-Adam:DragonHDLatestNeural | - | Fifty drops to forty. Twenty percent of forty is only eight.
+v27_3_ans | en-US-Adam:DragonHDLatestNeural | - | Forty eight. B.
+v27_4_q | en-US-Adam:DragonHDLatestNeural | - | Number four. What's the fifth number?
+v27_4_trap | en-US-Adam:DragonHDLatestNeural | - | Fourteen looks about right. It's not.
+v27_4_do | en-US-Adam:DragonHDLatestNeural | - | Use totals. Four tens is forty. Five twelves is sixty.
+v27_4_ans | en-US-Adam:DragonHDLatestNeural | - | So it's twenty. C.
+v27_5_q | en-US-Adam:DragonHDLatestNeural | - | Number five. Solve this inequality.
+v27_5_trap | en-US-Adam:DragonHDLatestNeural | - | Divide by negative two, and you want choice A. Wait.
+v27_5_do | en-US-Adam:DragonHDLatestNeural | - | Divide by a negative, and the sign flips.
+v27_5_ans | en-US-Adam:DragonHDLatestNeural | - | x is less than negative four. B.
+v27_6_q | en-US-Adam:DragonHDLatestNeural | - | Number six. No solution. What's k?
+v27_6_trap | en-US-Adam:DragonHDLatestNeural | - | Not three. The x numbers don't match yet.
+v27_6_do | en-US-Adam:DragonHDLatestNeural | - | No solution means parallel. The first line doubles, two to four. So three doubles too.
+v27_6_ans | en-US-Adam:DragonHDLatestNeural | - | Six. B.
+v27_7_q | en-US-Adam:DragonHDLatestNeural | - | Number seven. How many months?
+v27_7_trap | en-US-Adam:DragonHDLatestNeural | - | One sixty five over fifteen is eleven. But that charges the join fee to every month.
+v27_7_do | en-US-Adam:DragonHDLatestNeural | - | Take off the thirty first. One thirty five over fifteen.
+v27_7_ans | en-US-Adam:DragonHDLatestNeural | - | Nine. A.
+v27_8_q | en-US-Adam:DragonHDLatestNeural | - | Number eight. What's f of negative three?
+v27_8_trap | en-US-Adam:DragonHDLatestNeural | - | Negative nineteen? Only if you forget the parentheses.
+v27_8_do | en-US-Adam:DragonHDLatestNeural | - | Negative three, squared, is positive nine. Double it, take away one.
+v27_8_ans | en-US-Adam:DragonHDLatestNeural | - | Seventeen. C.
+v27_9_q | en-US-Adam:DragonHDLatestNeural | - | Number nine. Cube this.
+v27_9_trap | en-US-Adam:DragonHDLatestNeural | - | The three in front gets cubed too.
+v27_9_do | en-US-Adam:DragonHDLatestNeural | - | Three times three times three is twenty seven. And two times three is six.
+v27_9_ans | en-US-Adam:DragonHDLatestNeural | - | Twenty seven x to the sixth. D.
+v27_10_q | en-US-Adam:DragonHDLatestNeural | - | Number ten. Thirty is forty percent of what?
+v27_10_trap | en-US-Adam:DragonHDLatestNeural | - | Forty percent of thirty is twelve. That's backwards.
+v27_10_do | en-US-Adam:DragonHDLatestNeural | - | The answer has to be bigger than thirty. Thirty over point four.
+v27_10_ans | en-US-Adam:DragonHDLatestNeural | - | Seventy five. D.
+v27_11_q | en-US-Adam:DragonHDLatestNeural | - | Number eleven. What's the minimum value?
+v27_11_trap | en-US-Adam:DragonHDLatestNeural | - | Four is where it happens. That's x.
+v27_11_do | en-US-Adam:DragonHDLatestNeural | - | Plug four in. Sixteen minus thirty two plus ten.
+v27_11_ans | en-US-Adam:DragonHDLatestNeural | - | Negative six. A.
+v27_12_q | en-US-Adam:DragonHDLatestNeural | - | Number twelve. What's the perimeter?
+v27_12_trap | en-US-Adam:DragonHDLatestNeural | - | Seventeen is just the long side.
+v27_12_do | en-US-Adam:DragonHDLatestNeural | - | Add all three. Eight plus fifteen plus seventeen.
+v27_12_ans | en-US-Adam:DragonHDLatestNeural | - | Forty. C.
+v27_13_q | en-US-Adam:DragonHDLatestNeural | - | Number thirteen. How many after twelve hours?
+v27_13_trap | en-US-Adam:DragonHDLatestNeural | - | Four doublings isn't times eight.
+v27_13_do | en-US-Adam:DragonHDLatestNeural | - | It's two times two times two times two. Sixteen.
+v27_13_ans | en-US-Adam:DragonHDLatestNeural | - | Thirty two hundred. D.
+v27_14_q | en-US-Adam:DragonHDLatestNeural | - | Number fourteen. What's the diameter?
+v27_14_trap | en-US-Adam:DragonHDLatestNeural | - | The root of forty nine is seven. That's the radius.
+v27_14_do | en-US-Adam:DragonHDLatestNeural | - | The diameter is twice that.
+v27_14_ans | en-US-Adam:DragonHDLatestNeural | - | Fourteen. B. Read the last word.
+v27_15_q | en-US-Adam:DragonHDLatestNeural | - | Number fifteen. How many solutions?
+v27_15_trap | en-US-Adam:DragonHDLatestNeural | - | Square it, and x is sixteen. One solution. Now check it.
+v27_15_do | en-US-Adam:DragonHDLatestNeural | - | The square root of sixteen is positive four. It never comes out negative.
+v27_15_ans | en-US-Adam:DragonHDLatestNeural | - | Zero solutions. A.
+v27_16_q | en-US-Adam:DragonHDLatestNeural | - | Number sixteen. What's the cosine of the other angle?
+v27_16_trap | en-US-Adam:DragonHDLatestNeural | - | Don't go looking for point eight. That's the cosine of x.
+v27_16_do | en-US-Adam:DragonHDLatestNeural | - | The sine of one angle is the cosine of the other one. Same number.
+v27_16_ans | en-US-Adam:DragonHDLatestNeural | - | Point six. B.
+v27_17_q | en-US-Adam:DragonHDLatestNeural | - | Number seventeen. The solutions are four apart. What's c?
+v27_17_trap | en-US-Adam:DragonHDLatestNeural | - | Twenty five would make them the same number.
+v27_17_do | en-US-Adam:DragonHDLatestNeural | - | They add to ten, and they're four apart. Seven and three. Multiply them.
+v27_17_ans | en-US-Adam:DragonHDLatestNeural | - | Twenty one. B.
+v27_18_q | en-US-Adam:DragonHDLatestNeural | - | Number eighteen. Solve for x.
+v27_18_trap | en-US-Adam:DragonHDLatestNeural | - | Cross multiply, and you get thirty six. Don't stop there.
+v27_18_do | en-US-Adam:DragonHDLatestNeural | - | That's x squared. Take the square root.
+v27_18_ans | en-US-Adam:DragonHDLatestNeural | - | Six. B.
+v27_19_q | en-US-Adam:DragonHDLatestNeural | - | Number nineteen. How long is the arc?
+v27_19_trap | en-US-Adam:DragonHDLatestNeural | - | Twelve pi is the whole circle.
+v27_19_do | en-US-Adam:DragonHDLatestNeural | - | One twenty out of three sixty is one third of it.
+v27_19_ans | en-US-Adam:DragonHDLatestNeural | - | Four pi. B.
+v27_20_q | en-US-Adam:DragonHDLatestNeural | - | Number twenty. What's the y intercept?
+v27_20_trap | en-US-Adam:DragonHDLatestNeural | - | Use a slope of two, and you get negative seven. That's parallel.
+v27_20_do | en-US-Adam:DragonHDLatestNeural | - | Perpendicular means flip it, and change the sign. Negative one half. From four back to zero, it goes up two.
+v27_20_ans | en-US-Adam:DragonHDLatestNeural | - | Three. C.
+v27_21_q | en-US-Adam:DragonHDLatestNeural | - | Number twenty one. What's f of three?
+v27_21_trap | en-US-Adam:DragonHDLatestNeural | - | Three to forty eight is times sixteen. But that took two steps.
+v27_21_do | en-US-Adam:DragonHDLatestNeural | - | So each step is times four. Take forty eight, one more step.
+v27_21_ans | en-US-Adam:DragonHDLatestNeural | - | One ninety two. C.
+v27_22_q | en-US-Adam:DragonHDLatestNeural | - | Number twenty two. The hardest one. What's x plus y, squared?
+v27_22_trap | en-US-Adam:DragonHDLatestNeural | - | Forty plus twelve is fifty two. So close.
+v27_22_do | en-US-Adam:DragonHDLatestNeural | - | When you square it, you get x y twice. Forty plus twenty four.
+v27_22_ans | en-US-Adam:DragonHDLatestNeural | - | Sixty four. C. And you never found x or y.
+out5_score | en-US-Adam:DragonHDLatestNeural | - | That's the whole module. How many did you get, out of twenty two? Put your score in the comments.
+out5_bye | en-US-Adam:DragonHDLatestNeural | - | And tomorrow, redo every one you missed.
+v37_1_intro | en-US-Adam:DragonHDLatestNeural | - | On the SAT, an answer can be totally true, and still be wrong.
+v37_1_q | en-US-Adam:DragonHDLatestNeural | - | Question one. Listen for the main purpose.
+v37_1_read | en-US-Adam:DragonHDLatestNeural | - | Flamingos hatch with gray feathers. The shrimp and algae they eat contain natural pigments, which slowly turn those feathers pink. Zoos know this well. Without the pigments in their food, flamingos fade.
+v37_1_m | en-US-JennyNeural | angry | It's A! It literally talks about zoos.
+v37_1_me | en-US-Andrew:DragonHDLatestNeural | - | In one sentence. What are the other ones about?
+v37_1_j | en-US-JasonNeural | - | So, C? Zoos should change the food?
+v37_1_me2 | en-US-Andrew:DragonHDLatestNeural | - | Show me the word should.
+v37_1_ans | en-US-Adam:DragonHDLatestNeural | - | Every sentence is about the color. Choice B. The right answer covers the whole text.
+v37_2_q | en-US-Adam:DragonHDLatestNeural | - | Question two. This one's about order.
+v37_2_read | en-US-Adam:DragonHDLatestNeural | - | In the early eighteen hundreds, a French officer named Charles Barbier invented a code of raised dots. But his symbols were too tall to feel with one fingertip. Louis Braille, a blind student in Paris, kept the dots, shrank the symbols, and made them far easier to read.
+v37_2_m | en-US-JennyNeural | cheerful | Somebody has an idea, somebody improves it. A. Easy.
+v37_2_me | en-US-Andrew:DragonHDLatestNeural | - | Who had the idea first?
+v37_2_m2 | en-US-JennyNeural | terrified | Barbier. The officer. Oh no.
+v37_2_me2 | en-US-Andrew:DragonHDLatestNeural | - | Right people. Wrong order.
+v37_2_ans | en-US-Adam:DragonHDLatestNeural | - | Invention. Problem. Better version. Choice D. On structure questions, check the order.
+v37_3_q | en-US-Adam:DragonHDLatestNeural | - | Question three. Watch the underlined sentence.
+v37_3_read | en-US-Adam:DragonHDLatestNeural | - | Crows seem to recognize human faces. In one study, researchers wearing a rubber mask trapped several crows and let them go, and for years afterward, crows in the area scolded anyone wearing that mask.
+v37_3_j | en-US-JasonNeural | cheerful | That's the main point, right? A.
+v37_3_me | en-US-Andrew:DragonHDLatestNeural | - | What does the first sentence do?
+v37_3_j2 | en-US-JasonNeural | terrified | It says crows know faces. Wait. That's the main point.
+v37_3_me2 | en-US-Andrew:DragonHDLatestNeural | - | So the study is there to back it up.
+v37_3_ans | en-US-Adam:DragonHDLatestNeural | - | Claim first, then evidence. Choice B. Match the job to the sentence they asked about.
+v37_4_q | en-US-Adam:DragonHDLatestNeural | - | Question four. This one gets a lot of people.
+v37_4_read | en-US-Adam:DragonHDLatestNeural | - | Some critics call city parks a waste of money. It is true that a large park is expensive to maintain. But on hot days, a shaded park can be much cooler than the streets around it, and anyone can walk in for free.
+v37_4_m | en-US-JennyNeural | shouting | The writer hates parks. A!
+v37_4_me | en-US-Andrew:DragonHDLatestNeural | - | Then why does the next sentence start with but?
+v37_4_m2 | en-US-JennyNeural | sad | Ugh. So they like parks?
+v37_4_me2 | en-US-Andrew:DragonHDLatestNeural | - | They're just being fair first.
+v37_4_ans | en-US-Adam:DragonHDLatestNeural | - | It gives the critics one point, then turns around. Choice C. When you see, it is true that, look for the but.
+v37_5_q | en-US-Adam:DragonHDLatestNeural | - | Last one. A short story, written for this video.
+v37_5_read | en-US-Adam:DragonHDLatestNeural | - | Mina had practiced the speech forty times. On stage, the first line vanished. She looked at the crowd, laughed at herself, and talked about her brother instead. Nobody noticed the paper, still folded in her hand.
+v37_5_m | en-US-JennyNeural | cheerful | It's about her brother. A.
+v37_5_me | en-US-Andrew:DragonHDLatestNeural | - | He gets four words.
+v37_5_j | en-US-JasonNeural | - | Then C. Practicing did nothing.
+v37_5_me2 | en-US-Andrew:DragonHDLatestNeural | - | It's a story. It isn't arguing with you.
+v37_5_ans | en-US-Adam:DragonHDLatestNeural | - | Ask what changes. The plan falls apart, and she keeps going. Choice B.
+out6_score | en-US-Adam:DragonHDLatestNeural | - | That's all five. How many did you get? Put your score in the comments.
+out6_bye | en-US-Adam:DragonHDLatestNeural | - | Then send this to the friend who always picks A.
+v38_1_intro | en-US-Adam:DragonHDLatestNeural | - | Two short texts, one question, and a group chat that gets it wrong every time.
+v38_1_q | en-US-Adam:DragonHDLatestNeural | - | Question one. Do these two agree, or fight?
+v38_1_read | en-US-Adam:DragonHDLatestNeural | - | Each bottlenose dolphin has its own whistle. Dolphins respond to copies of their own whistle, so some scientists think the whistles work like names.
+v38_1_read2 | en-US-Adam:DragonHDLatestNeural | - | Wild elephants in Kenya also seem to call each other by name. But unlike dolphins, they don't seem to imitate the animal they're calling.
+v38_1_m | en-US-JennyNeural | shouting | It says but! They disagree! A!
+v38_1_me | en-US-Andrew:DragonHDLatestNeural | - | Keep reading. It also says also.
+v38_1_j | en-US-JasonNeural | cheerful | So it's exactly the same. D.
+v38_1_me2 | en-US-Andrew:DragonHDLatestNeural | - | Then what's the but for?
+v38_1_ans | en-US-Adam:DragonHDLatestNeural | - | Also, plus but. Same idea, with a difference. Choice C.
+v38_2_q | en-US-Adam:DragonHDLatestNeural | - | Question two. One text has a puzzle. The other one solves it.
+v38_2_read | en-US-Adam:DragonHDLatestNeural | - | In nineteen fifty nine, the first photos of the far side of the Moon surprised scientists. The near side has wide, dark plains of lava. The far side has very few.
+v38_2_read2 | en-US-Adam:DragonHDLatestNeural | - | On average, the Moon's crust is thicker on the far side. Many scientists think that made it harder for lava to break through there.
+v38_2_j | en-US-JasonNeural | cheerful | It's the crust. The thinner crust. B!
+v38_2_me | en-US-Andrew:DragonHDLatestNeural | - | Read that word again.
+v38_2_j2 | en-US-JasonNeural | terrified | Thicker. It says thicker.
+v38_2_me2 | en-US-Andrew:DragonHDLatestNeural | - | Right idea. One wrong word.
+v38_2_ans | en-US-Adam:DragonHDLatestNeural | - | Thick crust, less lava. Choice C. One wrong word kills the whole answer.
+v38_3_q | en-US-Adam:DragonHDLatestNeural | - | Question three. Paper against screens.
+v38_3_read | en-US-Adam:DragonHDLatestNeural | - | Students should read on paper. They remember more when they can turn real pages.
+v38_3_read2 | en-US-Adam:DragonHDLatestNeural | - | The screen may not be the problem. People tend to rush on screens. When they slow down and take notes, the difference can shrink.
+v38_3_m | en-US-JennyNeural | cheerful | Text two loves screens. A!
+v38_3_me | en-US-Andrew:DragonHDLatestNeural | - | Always better? Where does it say always?
+v38_3_m2 | en-US-JennyNeural | sad | It says, may. And, can.
+v38_3_me2 | en-US-Andrew:DragonHDLatestNeural | - | Careful text. Careful answer.
+v38_3_ans | en-US-Adam:DragonHDLatestNeural | - | The problem is rushing, not the screen. Choice B. Soft words in the text mean soft words in the answer.
+v38_4_q | en-US-Adam:DragonHDLatestNeural | - | Question four. What would both of them say yes to?
+v38_4_read | en-US-Adam:DragonHDLatestNeural | - | Zoos do important work. They protect rare species, and they teach visitors to care about them.
+v38_4_read2 | en-US-Adam:DragonHDLatestNeural | - | It's true that zoos have helped some rare species survive. Still, a small space is no life for a large animal.
+v38_4_j | en-US-JasonNeural | - | They're both about animals in zoos. B?
+v38_4_me | en-US-Andrew:DragonHDLatestNeural | - | Text two says a small space is no life.
+v38_4_m | en-US-JennyNeural | angry | So they agree on nothing!
+v38_4_me2 | en-US-Andrew:DragonHDLatestNeural | - | Look at how text two starts.
+v38_4_ans | en-US-Adam:DragonHDLatestNeural | - | It's true that zoos help rare species. Text one says it too. Choice D. Both means you can point to it twice.
+v38_5_q | en-US-Adam:DragonHDLatestNeural | - | Last one. Sea monsters.
+v38_5_read | en-US-Adam:DragonHDLatestNeural | - | Old maps show sea monsters in the ocean. Clearly, the sailors of that time believed the monsters were real.
+v38_5_read2 | en-US-Adam:DragonHDLatestNeural | - | Mapmakers often copied their monsters from books. A map with monsters looked exciting, and it was easier to sell to a rich buyer.
+v38_5_m | en-US-JennyNeural | cheerful | B. Rich buyers. It's right there!
+v38_5_me | en-US-Andrew:DragonHDLatestNeural | - | The words are there. Is the idea?
+v38_5_m2 | en-US-JennyNeural | terrified | It never says they were scared.
+v38_5_me2 | en-US-Andrew:DragonHDLatestNeural | - | That's how they get you.
+v38_5_ans | en-US-Adam:DragonHDLatestNeural | - | The monsters were there to sell maps. Choice A. Match the idea, not the words.
+out7_score | en-US-Adam:DragonHDLatestNeural | - | So, out of five, how many did you get? Put it in the comments.
+out7_bye | en-US-Adam:DragonHDLatestNeural | - | And next time, find it in the text first.
+v39_1_intro | en-US-Adam:DragonHDLatestNeural | - | Five main idea questions. The wrong answers are all things you just read.
+v39_1_q | en-US-Adam:DragonHDLatestNeural | - | Question one. What's the main idea?
+v39_1_read | en-US-Adam:DragonHDLatestNeural | - | Leafcutter ants march in long lines, carrying pieces of leaves. But they aren't bringing home dinner. They feed the leaves to a fungus that grows inside the nest, and the fungus becomes food for the colony.
+v39_1_m | en-US-JennyNeural | cheerful | Ants. Leaves. Long lines. A!
+v39_1_me | en-US-Andrew:DragonHDLatestNeural | - | That's true. It's also just the first sentence.
+v39_1_j | en-US-JasonNeural | - | B, then. Insects grow food.
+v39_1_me2 | en-US-Andrew:DragonHDLatestNeural | - | Many insects? I count one.
+v39_1_ans | en-US-Adam:DragonHDLatestNeural | - | The but tells you where the point is. They farm. Choice D.
+v39_2_q | en-US-Adam:DragonHDLatestNeural | - | Question two. What did people believe back then?
+v39_2_read | en-US-Adam:DragonHDLatestNeural | - | In eighteen fifty eight, sewage in the River Thames smelled so bad that people called it the Great Stink. Most people at the time believed that foul air spread diseases like cholera. Parliament, which sat right beside the river, soon paid for new sewers.
+v39_2_j | en-US-JasonNeural | - | A. Dirty water. I learned that in biology.
+v39_2_me | en-US-Andrew:DragonHDLatestNeural | - | You're right about cholera.
+v39_2_j2 | en-US-JasonNeural | cheerful | Yes!
+v39_2_me2 | en-US-Andrew:DragonHDLatestNeural | - | And wrong about the question. What did they believe?
+v39_2_ans | en-US-Adam:DragonHDLatestNeural | - | Find the line. Foul air. Choice B. The text beats what you already know.
+v39_3_q | en-US-Adam:DragonHDLatestNeural | - | Question three. Who gets what?
+v39_3_read | en-US-Adam:DragonHDLatestNeural | - | A bird called the honeyguide leads people to wild bees' nests. The people calm the bees with smoke, open the nest, and take the honey. Then the bird eats the wax they leave behind.
+v39_3_m | en-US-JennyNeural | cheerful | It's a honey guide. It gets honey. A!
+v39_3_me | en-US-Andrew:DragonHDLatestNeural | - | Who takes the honey?
+v39_3_j | en-US-JasonNeural | - | The people. So it gets help finding nests?
+v39_3_me2 | en-US-Andrew:DragonHDLatestNeural | - | The bird is the one leading!
+v39_3_ans | en-US-Adam:DragonHDLatestNeural | - | The bird gets the wax. Choice C. Always check who does what.
+v39_4_q | en-US-Adam:DragonHDLatestNeural | - | Question four. A short story, written for this video.
+v39_4_read | en-US-Adam:DragonHDLatestNeural | - | Ana had watched her grandmother wrap flowers a thousand times. Her own first try fell apart while a customer waited. On the second try, she slowed down and folded the paper corner over corner, and this time it held.
+v39_4_j | en-US-JasonNeural | - | A thousand times. That's a lot. A.
+v39_4_me | en-US-Andrew:DragonHDLatestNeural | - | That's before the story even starts.
+v39_4_m | en-US-JennyNeural | angry | I'd be so mad at that customer. C!
+v39_4_me2 | en-US-Andrew:DragonHDLatestNeural | - | That's you, not Ana.
+v39_4_ans | en-US-Adam:DragonHDLatestNeural | - | Look for the change. It falls apart, then it holds. Choice B.
+v39_5_q | en-US-Adam:DragonHDLatestNeural | - | Last one. A tiny poem, written for this video.
+v39_5_read | en-US-Adam:DragonHDLatestNeural | - | The river does not hurry to the sea. It bends, it rests in pools beneath the trees, and still, by night, it gets where it must be.
+v39_5_j | en-US-JasonNeural | - | It rests under the trees. So, A?
+v39_5_me | en-US-Andrew:DragonHDLatestNeural | - | It's a poem. It isn't about traffic.
+v39_5_m | en-US-JennyNeural | terrified | Is the river me? With homework?
+v39_5_me2 | en-US-Andrew:DragonHDLatestNeural | - | Honestly, yes.
+v39_5_ans | en-US-Adam:DragonHDLatestNeural | - | It doesn't hurry, and it still gets there. Choice C. In a poem, ask what the picture means.
