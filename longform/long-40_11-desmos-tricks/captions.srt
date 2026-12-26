@@ -1,0 +1,483 @@
+1
+00:00:00,148 --> 00:00:02,222
+By hand, this is three equations.
+
+2
+00:00:02,222 --> 00:00:04,377
+In Desmos, it's one line.
+
+3
+00:00:04,377 --> 00:00:06,047
+Three points on a parabola.
+
+4
+00:00:06,048 --> 00:00:09,169
+What's f(8)? The trap is 57.
+
+5
+00:00:09,313 --> 00:00:12,721
+3 to 30 is +27, so you just add 27 again.
+
+6
+00:00:12,721 --> 00:00:15,091
+But a parabola isn't a line.
+
+7
+00:00:15,091 --> 00:00:16,462
+You could do the algebra.
+
+8
+00:00:16,462 --> 00:00:18,683
+Plug in all three points, then solve for a,
+
+9
+00:00:18,683 --> 00:00:21,817
+b, and c. One sign error, and you're done.
+
+10
+00:00:21,817 --> 00:00:24,928
+Or, open Desmos, and put the points in a
+
+11
+00:00:24,928 --> 00:00:27,273
+table. Then type one line.
+
+12
+00:00:27,276 --> 00:00:34,054
+y₁, squiggle, ax₁² + bx₁ + c.
+
+13
+00:00:34,054 --> 00:00:37,467
+That squiggle means, find the curve for me.
+
+14
+00:00:37,504 --> 00:00:38,319
+And there it is.
+
+15
+00:00:38,319 --> 00:00:40,726
+a = 2. b = −5.
+
+16
+00:00:40,726 --> 00:00:43,332
+c = 5. Then plug in 8.
+
+17
+00:00:43,332 --> 00:00:47,849
+93. Choice C. So any time you see points,
+
+18
+00:00:47,918 --> 00:00:51,116
+and a missing equation, that's your move.
+
+19
+00:00:51,116 --> 00:00:52,860
+That's trick one of eleven.
+
+20
+00:00:52,870 --> 00:00:54,833
+The next one solves a system without solving
+
+21
+00:00:54,833 --> 00:00:55,657
+for anything.
+
+22
+00:00:56,483 --> 00:00:58,578
+Trick 2. Two equations, and the question
+
+23
+00:00:58,578 --> 00:01:00,128
+wants x times y.
+
+24
+00:01:00,207 --> 00:01:01,640
+Don't solve anything.
+
+25
+00:01:01,640 --> 00:01:04,149
+Type both lines exactly as they are, and
+
+26
+00:01:04,149 --> 00:01:05,417
+click where they cross.
+
+27
+00:01:05,417 --> 00:01:08,882
+3, 2. Now the trap.
+
+28
+00:01:08,882 --> 00:01:11,525
+Choice B is 3, but that's just x.
+
+29
+00:01:11,572 --> 00:01:14,205
+3 × 2 is 6. Choice D.
+
+30
+00:01:14,257 --> 00:01:16,283
+Click the crossing, then read the question
+
+31
+00:01:16,283 --> 00:01:17,126
+one more time.
+
+32
+00:01:17,459 --> 00:01:20,866
+Trick 3. The square root of 2x + 15 equals
+
+33
+00:01:20,866 --> 00:01:23,694
+x. Find every solution.
+
+34
+00:01:23,761 --> 00:01:26,621
+Do the algebra, and you get 5 and −3.
+
+35
+00:01:26,621 --> 00:01:27,671
+So you pick both.
+
+36
+00:01:27,706 --> 00:01:29,714
+Trap. Graph the left side.
+
+37
+00:01:29,714 --> 00:01:31,005
+Graph the right side.
+
+38
+00:01:31,005 --> 00:01:33,009
+They only meet once, at 5.
+
+39
+00:01:33,010 --> 00:01:35,633
+−3 is fake, because a square root never
+
+40
+00:01:35,633 --> 00:01:36,878
+comes out negative.
+
+41
+00:01:36,920 --> 00:01:38,294
+The answer is just 5.
+
+42
+00:01:38,294 --> 00:01:39,063
+Choice A.
+
+43
+00:01:39,559 --> 00:01:41,960
+Trick 4. This equation has exactly 1
+
+44
+00:01:41,960 --> 00:01:43,627
+solution. What's k?
+
+45
+00:01:43,679 --> 00:01:45,340
+Type it with the k still in there.
+
+46
+00:01:45,401 --> 00:01:47,229
+Desmos offers you a slider.
+
+47
+00:01:47,293 --> 00:01:49,013
+Take it, and drag.
+
+48
+00:01:49,013 --> 00:01:52,463
+The parabola climbs, and climbs, and right
+
+49
+00:01:52,463 --> 00:01:54,839
+at 9, it just touches the line.
+
+50
+00:01:54,839 --> 00:01:57,037
+1 touch, 1 solution.
+
+51
+00:01:57,037 --> 00:01:58,958
+k is 9. Choice B.
+
+52
+00:01:58,975 --> 00:01:59,904
+Mystery letter?
+
+53
+00:01:59,920 --> 00:02:00,762
+Make it a slider.
+
+54
+00:02:01,217 --> 00:02:04,238
+Trick 5. A ball is launched, and this is its
+
+55
+00:02:04,238 --> 00:02:05,723
+height after t seconds.
+
+56
+00:02:05,750 --> 00:02:06,800
+How high does it get?
+
+57
+00:02:06,861 --> 00:02:09,542
+Type it with x instead of t, zoom out, and
+
+58
+00:02:09,542 --> 00:02:10,393
+click the very top.
+
+59
+00:02:10,393 --> 00:02:15,097
+2, 69. 2 is sitting right there in choice A.
+
+60
+00:02:15,097 --> 00:02:17,138
+But 2 is the time, not the height.
+
+61
+00:02:17,213 --> 00:02:18,724
+The height is 69.
+
+62
+00:02:18,724 --> 00:02:19,613
+Choice D.
+
+63
+00:02:20,092 --> 00:02:23,277
+Trick 6. How far apart are the 2 solutions?
+
+64
+00:02:23,346 --> 00:02:24,198
+Skip the factoring.
+
+65
+00:02:24,198 --> 00:02:27,003
+Graph it, and click where it hits the x
+
+66
+00:02:27,003 --> 00:02:29,913
+axis. −1.5, and 5.
+
+67
+00:02:29,923 --> 00:02:33,394
+From −1.5 up to 5 is 6.5.
+
+68
+00:02:33,394 --> 00:02:36,288
+Choice C. Add them instead, and you land on
+
+69
+00:02:36,288 --> 00:02:38,152
+choice A. That's the trap.
+
+70
+00:02:38,550 --> 00:02:41,493
+Trick 7. 2 inequalities, 4 points.
+
+71
+00:02:41,540 --> 00:02:42,683
+Which point works?
+
+72
+00:02:42,823 --> 00:02:45,869
+Type both. Desmos shades each one, and you
+
+73
+00:02:45,869 --> 00:02:47,243
+want the overlap.
+
+74
+00:02:47,247 --> 00:02:49,343
+Now drop in all 4 points.
+
+75
+00:02:49,472 --> 00:02:51,107
+(3, 3) looks fine.
+
+76
+00:02:51,107 --> 00:02:53,274
+But it's sitting on the dashed line, and
+
+77
+00:02:53,274 --> 00:02:55,426
+dashed means it doesn't count.
+
+78
+00:02:55,495 --> 00:02:59,130
+(1, 2) is the only point inside.
+
+79
+00:02:59,130 --> 00:02:59,870
+Choice C.
+
+80
+00:03:00,217 --> 00:03:02,405
+Trick 8. Which expression is equivalent to
+
+81
+00:03:02,405 --> 00:03:04,383
+this mess? Don't expand it.
+
+82
+00:03:04,383 --> 00:03:07,930
+Graph it. Then graph the choices, one at a
+
+83
+00:03:07,930 --> 00:03:10,754
+time. Choice A has the same shape, but it's
+
+84
+00:03:10,754 --> 00:03:13,282
+too low. Somebody dropped a negative.
+
+85
+00:03:13,334 --> 00:03:15,330
+Choice B lands right on top.
+
+86
+00:03:15,330 --> 00:03:17,153
+Same graph, same expression.
+
+87
+00:03:17,526 --> 00:03:19,991
+Trick 9. What's f(g(4))?
+
+88
+00:03:20,099 --> 00:03:22,564
+Type f. Type g.
+
+89
+00:03:22,564 --> 00:03:24,944
+Then type the question itself, and Desmos
+
+90
+00:03:24,944 --> 00:03:25,527
+just tells you.
+
+91
+00:03:25,527 --> 00:03:29,902
+21. Do it backwards, g of f, and you get −1.
+
+92
+00:03:29,927 --> 00:03:31,356
+Yep, that's choice A.
+
+93
+00:03:31,442 --> 00:03:33,826
+Choice D. Copy the question exactly, and the
+
+94
+00:03:33,826 --> 00:03:35,131
+order takes care of itself.
+
+95
+00:03:35,559 --> 00:03:38,133
+Trick 10. What's the mean minus the median?
+
+96
+00:03:38,253 --> 00:03:41,080
+The two numbers in the middle are 8 and 21.
+
+97
+00:03:41,126 --> 00:03:43,163
+But this list isn't in order, so that's not
+
+98
+00:03:43,163 --> 00:03:46,334
+the median. Type L equals, and put the
+
+99
+00:03:46,334 --> 00:03:47,615
+numbers in brackets.
+
+100
+00:03:47,615 --> 00:03:50,915
+Then type mean of L, minus median of L.
+
+101
+00:03:50,994 --> 00:03:52,461
+Desmos sorts it for you.
+
+102
+00:03:52,496 --> 00:03:53,907
+2. Choice B.
+
+103
+00:03:54,317 --> 00:03:56,250
+Last one. Trick 11.
+
+104
+00:03:56,250 --> 00:03:58,183
+This function is exponential.
+
+105
+00:03:58,183 --> 00:04:00,785
+What's f(2)? 2 is halfway between 1 and 3,
+
+106
+00:04:00,785 --> 00:04:03,780
+so you go halfway between 12 and 108.
+
+107
+00:04:03,780 --> 00:04:06,080
+60. Trap. Remember the squiggle?
+
+108
+00:04:06,182 --> 00:04:07,473
+It works on any shape.
+
+109
+00:04:07,550 --> 00:04:09,948
+Same table, but now type a, times b to the
+
+110
+00:04:09,948 --> 00:04:12,937
+x₁. a = 4. b = 3.
+
+111
+00:04:12,977 --> 00:04:14,638
+The curve goes through every point.
+
+112
+00:04:14,718 --> 00:04:17,064
+Plug in 2, and you get 36.
+
+113
+00:04:17,064 --> 00:04:17,694
+Choice A.
+
+114
+00:04:18,240 --> 00:04:21,161
+So when should you not use Desmos?
+
+115
+00:04:21,183 --> 00:04:23,047
+When you can do it in your head.
+
+116
+00:04:23,093 --> 00:04:24,862
+And on word problems, you still have to
+
+117
+00:04:24,862 --> 00:04:26,403
+write the equation yourself.
+
+118
+00:04:26,503 --> 00:04:28,198
+So, how many did you get?
+
+119
+00:04:28,198 --> 00:04:30,837
+Out of 11. Put your score in the comments.
+
+120
+00:04:30,892 --> 00:04:32,382
+And practice these in Bluebook, because it's
+
+121
+00:04:32,382 --> 00:04:34,308
+the same calculator you get on test day.

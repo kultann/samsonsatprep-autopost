@@ -1,0 +1,30 @@
+{
+  "id": "long-40_11-desmos-tricks",
+  "type": "longform",
+  "order": 40,
+  "publish_at": "2026-12-29T16:00:00-06:00",
+  "video": "40_11-desmos-tricks.mp4",
+  "video_bytes": 100499362,
+  "title": "11 Desmos Tricks That Replace SAT Algebra",
+  "description": "Eleven SAT math questions, eleven ways to let the built-in Desmos calculator do the algebra. Try each one before the answer shows up, and count how many you get.\n\nCHAPTERS\n0:00 Trick 1: Find any curve from a table\n0:56 Trick 2: Systems without solving\n1:17 Trick 3: Kill the fake solution\n1:39 Trick 4: Sliders for mystery letters\n2:01 Trick 5: Maximums and minimums\n2:20 Trick 6: Click the zeros\n2:38 Trick 7: Shade the inequalities\n3:00 Trick 8: Equivalent expressions\n3:17 Trick 9: f(g(x)) typed exactly\n3:35 Trick 10: Mean and median lists\n3:54 Trick 11: Exponential from a table\n4:18 When not to use Desmos\n\nPut your score out of 11 in the comments.\n\nAll questions are original SAT-style questions written for this video, not official College Board questions. For official practice, use Bluebook and the free SAT Suite Question Bank. Desmos is the calculator built into Bluebook.\n\nDaily SAT practice: @samsonsatprep on Instagram\n\n#SAT #DigitalSAT #Desmos",
+  "tags": [
+    "Desmos SAT",
+    "Desmos tricks SAT",
+    "SAT math",
+    "digital SAT",
+    "SAT Desmos calculator",
+    "Desmos regression SAT",
+    "SAT math tricks",
+    "SAT prep",
+    "Bluebook Desmos",
+    "hard SAT math"
+  ],
+  "category": "27",
+  "language": "en",
+  "synthetic_media": false,
+  "made_for_kids": false,
+  "notify_subscribers": true,
+  "thumbnail": "thumbnail.png",
+  "captions": "captions.srt",
+  "video_url": "https://raw.githubusercontent.com/kultann/samsonsatprep-autopost/longform-media/40_11-desmos-tricks.mp4"
+}
