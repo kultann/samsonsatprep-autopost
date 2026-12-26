@@ -1,0 +1,31 @@
+{
+ "id": "reel09_log",
+ "publish_at": "2026-12-28T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "This thing cancels 2ˣ, no matter how big it gets.\n\n2ˣ hits 1,024 and log base 2 answers with 10. It passes a million at 2²⁰, and log just says 20. An exponential takes the exponent and gives you the number. A log takes the number and gives you the exponent back.\n\nThat makes them inverses, so their graphs are the same curve flipped over the line y = x.\n\nPart 3 is x!, and 2ˣ has no idea what it's in for. Follow @samsonsatprep to see it.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#exponential"
+ ],
+ "first_comment": "2ˣ or x!, who are you betting on in part 3?",
+ "youtube": {
+  "title": "2ˣ vs log: the one thing that cancels 2ˣ (Part 2)",
+  "description": "2ˣ meets its inverse. An exponential finds the number, and a log finds the exponent, so their graphs are mirror images over y = x.",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#exponential"
+  ]
+ }
+}

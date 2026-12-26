@@ -1,0 +1,31 @@
+{
+ "id": "reel15_zero",
+ "publish_at": "2026-12-30T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Nothing beats zero. x! was at 3,628,800, and one \"times zero\" wiped it out.\n\nDividing by zero doesn't work either, because it's undefined. So 2ˣ makes zero its exponent instead, and 2⁰ = 1. Then 0! joins in, and that's 1 too.\n\nAny number except zero, raised to the power of zero, is 1. As for 0⁰, that one depends on who you ask.\n\nPart 5 is coming. Follow @samsonsatprep.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#exponential"
+ ],
+ "first_comment": "So what is 0⁰?",
+ "youtube": {
+  "title": "Nothing Beats Zero... Until 2 Does This (Part 4)",
+  "description": "Any number except zero, to the power of zero, is 1. And 0! is 1 too.",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#exponential"
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "reel12_factorial",
+ "publish_at": "2026-12-29T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "This destroys 2ˣ, and for the first three rounds 2ˣ thinks it's winning.\n\nAt x = 3 it's 8 to 6. At x = 4 it's 16 to 24, and it never gets close again. By x = 7 it's 128 to 5,040.\n\n2ˣ multiplies by 2 every time. x! multiplies by the next number, so its multiplier keeps growing.\n\nThen somebody whispers \"times zero.\" Follow @samsonsatprep for part 4.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#exponential"
+ ],
+ "first_comment": "Can anything beat zero?",
+ "youtube": {
+  "title": "2ˣ vs x!: this destroys 2ˣ (Part 3)",
+  "description": "2ˣ multiplies by 2 every step. A factorial multiplies by the next number, so it runs away: 128 to 5,040 by x = 7.",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#exponential"
+  ]
+ }
+}
