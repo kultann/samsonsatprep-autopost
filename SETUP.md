@@ -220,6 +220,24 @@ Because you're an admin of the app, these work for your own Page without App Rev
   reel after 6 tries. Instagram and YouTube are never held up by it.
 - `FB_PAGE=0` turns it off.
 
+## 10. One question a day on Threads (15 min)
+
+Each day at the first run after 5 PM Central, the bot posts the next question from `threads/questions.json` as a text
+post on Threads. The list is a queue without dates. Only add questions Samson has approved.
+
+1. **developers.facebook.com** → **My Apps** → open the app the bot uses → **Use cases** → add **Access the Threads API**.
+   If it isn't offered there, create a new app with that use case.
+2. In that use case, add the permission `threads_content_publish` (`threads_basic` is already on).
+3. **App roles → Roles → Add People → Threads Tester** → `samsonsatprep`. Accept the invite in Threads:
+   **Settings → Account → Website permissions → Invites**.
+4. Get a long-lived token for @samsonsatprep and save it as the repo secret `THREADS_ACCESS_TOKEN`. The
+   `refresh-ig-token` workflow renews it every Monday (it lasts 60 days).
+5. **Actions → check-connections → Run workflow** should show `OK   Threads token -> @samsonsatprep`.
+6. Repo variable `THREADS` = `test` posts one question once. `1` = one a day. `0` = off.
+
+If a publish gets no clear answer from Threads, the question is logged as `unsure` in `state/posted.json` and is not
+retried, so the same question never goes out twice. You get a phone push when 3 questions are left.
+
 ## Day to day
 
 - New post = a folder in `posts/` with JPEG slides and a `post.json`. `tools/make_post.py` builds it from PNG slides.

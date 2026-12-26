@@ -97,6 +97,15 @@ FB_RUPLOAD = f"https://rupload.facebook.com/video-upload/{FB_API_VERSION}"
 FB_MAX_PER_RUN = int(os.environ.get("FB_MAX_PER_RUN", "") or 2)   # Meta allows 30 API-published Reels per 24 h
 FB_MAX_TRIES = int(os.environ.get("FB_MAX_TRIES", "") or 6)       # then give up on that reel and say so
 
+# One text question a day on Threads (Samson, 2026-12-26), from threads/questions.json. See autopost/threads.py.
+# Repo variable THREADS: 0 = off (default), test = post one question once, 1 = one a day.
+THREADS = (os.environ.get("THREADS", "") or "0").strip().lower()
+THREADS_ACCESS_TOKEN = os.environ.get("THREADS_ACCESS_TOKEN", "").strip()
+THREADS_USERNAME = "samsonsatprep"
+THREADS_GRAPH = "https://graph.threads.com/v1.0"
+THREADS_FILE = os.environ.get("THREADS_FILE", "threads/questions.json")
+THREADS_HOURS = (17, 22)   # Central: the first run from 5 PM posts; nothing goes out after 10 PM
+
 # First comment: right after a Reel goes live on Instagram / the Facebook Page, the account comments
 # a question on it (autopost/runner.py first_comment). Repo variable FIRST_COMMENT=0 turns it off.
 # The APIs can't pin comments: pin by hand in the app if you want it on top.

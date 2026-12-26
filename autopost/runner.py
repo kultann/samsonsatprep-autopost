@@ -25,7 +25,7 @@ from pathlib import Path
 
 import requests
 
-from . import config, facebook, instagram, longform, related, tiktok, youtube, ytpace
+from . import config, facebook, instagram, longform, related, threads, tiktok, youtube, ytpace
 
 IG_MAX_HASHTAGS = 5
 AUTO_TYPES = {"carousel", "image", "short"}  # reels/stories stay manual (trending audio)
@@ -341,6 +341,17 @@ def post_one(p, platform, tok):
     raise ValueError(f"unknown platform {platform}")
 
 
+def notify(title, body):
+    """Plain phone push (ntfy). Never breaks posting."""
+    if not config.NTFY_TOPIC or config.DRY_RUN:
+        return
+    try:
+        requests.post(f"{config.NTFY_SERVER}/{config.NTFY_TOPIC}", data=body.encode("utf-8"),
+                      headers={"Title": title}, timeout=15)
+    except Exception as e:
+        print(f"WARN push '{title}' failed: {e}")
+
+
 def notify_music(p, media_id):
     """Push a phone notification (ntfy) when a feed post goes live on Instagram, so music can
     be added in the app (post -> Edit -> Add music). Never breaks posting."""
@@ -624,6 +635,8 @@ def run(now=None):
     facebook_pass(posts, state, now)   # after Instagram/YouTube, never in their way (repo variable FB_PAGE)
     # long-form YouTube videos (longform/<id>/), off until the repo variable YT_LONGFORM=1
     failures += longform.run(now, state, tok, lambda s: None if config.DRY_RUN else save_state(s), cool=cool)
+    # one text question a day on Threads, off until the repo variable THREADS=1
+    failures += threads.run(now, state, save_state, cool, notify=notify)
     if not config.DRY_RUN and json.dumps(cool, sort_keys=True) != cool_before:
         save_cooldowns(cool)
     prune_videos(posts, state, now)
@@ -640,6 +653,9 @@ def check():
         print(f"{status} {p.get('id', p['_dir'])} {p.get('publish_at', '')} {p.get('type', '')}"
               + ("" if not errs else "  -> " + "; ".join(errs)))
     bad += longform.check()
+    for err in threads.errors(threads.load()):
+        bad += 1
+        print(f"BAD threads/questions.json: {err}")
     return 1 if bad else 0
 
 
