@@ -1,0 +1,31 @@
+{
+ "id": "reel33_notreal",
+ "publish_at": "2027-01-01T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "This number isn't real, and it still wins.\n\nSquare any real number and you never get a negative. Square i and you get −1. Keep multiplying by i and every step is a quarter turn: −1, −i, 1. After 4 turns you're back where you started, so i⁴ = 1.\n\nPart 7 is what it left behind. Follow @samsonsatprep.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#exponential"
+ ],
+ "first_comment": "So what is i to the 100th?",
+ "youtube": {
+  "title": "This Number Isn't Real (Part 6)",
+  "description": "i² = −1, i³ = −i, i⁴ = 1. Multiplying by i is a quarter turn, so the powers repeat every 4.",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#exponential"
+  ]
+ }
+}

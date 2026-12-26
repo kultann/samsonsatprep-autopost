@@ -1,0 +1,31 @@
+{
+ "id": "reel34_negative",
+ "publish_at": "2027-01-02T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Negative 1 ruins everything.\n\n1,024 × (−1) = −1,024, and log can't undo it, because it doesn't take negatives. Absolute value can. It only asks how far you are from zero, so |−1,024| = 1,024 and |−1| = 1.\n\nZero is still zero. Part 8 is coming, follow @samsonsatprep.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#exponential"
+ ],
+ "first_comment": "Who should show up in part 8?",
+ "youtube": {
+  "title": "Negative 1 Ruins Everything (Part 7)",
+  "description": "Absolute value is the distance from zero, so |−1,024| = 1,024 and |−1| = 1.",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#exponential"
+  ]
+ }
+}

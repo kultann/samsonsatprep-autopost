@@ -1,0 +1,31 @@
+{
+ "id": "reel32_infinity",
+ "publish_at": "2026-12-31T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "Zero meets infinity, and even \"times zero\" doesn't work, because 0 × ∞ is undefined.\n\nAdding 1 does nothing. Doubling does nothing. So they put infinity on the bottom of a fraction: 1/10, 1/1,000, 1/billion. The bigger the bottom gets, the closer the fraction gets to 0.\n\nPart 6 is next, and the new one isn't even real. Follow @samsonsatprep.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#exponential"
+ ],
+ "first_comment": "Is infinity a number?",
+ "youtube": {
+  "title": "Zero Meets Infinity (Part 5)",
+  "description": "The bigger the denominator, the closer the fraction gets to 0. And 0 × ∞ is undefined.",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#exponential"
+  ]
+ }
+}
