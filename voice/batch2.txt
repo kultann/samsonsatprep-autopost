@@ -1,0 +1,151 @@
+v28_1_intro: Seven ratio questions. The obvious answer is wrong every time.
+v28_1_q: Question one. Red to blue is three to five, and there are forty marbles. How many are blue?
+v28_1_trap: Three fifths of forty is twenty four. Trap. Three fifths compares red to blue, not to the whole jar.
+v28_1_do: Count the parts. Three plus five is eight parts, and forty over eight is five in each part.
+v28_1_ans: Blue has five parts. Five times five is twenty five. Choice C.
+v28_2_q: Question two. Thirty meters per second. What's that in kilometers per hour?
+v28_2_trap: Times sixty gives eighteen hundred, and it's sitting right there. But that's meters per minute.
+v28_2_do: An hour has thirty six hundred seconds. So multiply by thirty six hundred, then divide by a thousand for kilometers.
+v28_2_ans: That's one hundred eight. Choice B. Write the units, and cancel them.
+v28_3_q: Question three. A rug covers four square yards. How many square feet?
+v28_3_trap: Three feet in a yard, so twelve? Nope. That's choice A, and it's a trap.
+v28_3_do: Draw one square yard. It's three feet across, and three feet down. That's nine little squares.
+v28_3_ans: Four times nine is thirty six. Choice C. Square units? Square the conversion.
+v28_4_q: Question four. On this map, two inches is five miles. The park is three by four inches. What's the real area?
+v28_4_trap: The map area is twelve, times two point five, is thirty. Choice B, and it's wrong.
+v28_4_do: Change the sides first. Three inches is seven point five miles. Four inches is ten miles.
+v28_4_ans: Now multiply. Seventy five. Choice D. Scale the sides, never the area.
+v28_5_q: Question five. a to b is two to three. b to c is four to five. What's a to c?
+v28_5_trap: Grab the first and the last, and you get two to five. Trap. The b's don't match.
+v28_5_do: So make them match. Three and four both go into twelve. Now it's eight to twelve, and twelve to fifteen.
+v28_5_ans: The twelves line up, so a to c is eight to fifteen. Choice B.
+v28_6_q: Question six. Sixty miles there, at thirty miles an hour. Sixty miles back, at sixty. What's the average speed?
+v28_6_trap: Forty five, right? Everyone wants to average the speeds. But she spends more time going slow.
+v28_6_do: Use total miles over total time. The way there takes two hours. The way back takes one. That's one hundred twenty miles in three hours.
+v28_6_ans: Forty. Choice A.
+v28_7_q: Last one. Forty five bottles every three minutes. How many hours for fifty four hundred bottles?
+v28_7_do: Forty five over three is fifteen bottles a minute. Fifty four hundred over fifteen is three hundred sixty.
+v28_7_trap: And there it is, choice D. Stop. Three sixty what? Minutes. The question said hours.
+v28_7_ans: Divide by sixty. Six hours. Choice A.
+out1_score: That's all seven. How many did you get? Put your score in the comments.
+out1_bye: And tell me which one got you.
+v29_1_intro: Seven probability questions. One tiny word decides every one of them.
+v29_1_q: Question one. We pick a ninth grader at random. What's the chance they walk?
+v29_1_trap: Sixteen walkers out of one hundred is four twenty fifths. Trap. We're not picking from everyone.
+v29_1_do: We're picking a ninth grader. So cover up the rest of the table. Only this row counts. Forty students.
+v29_1_ans: Sixteen over forty is two fifths. Choice C.
+v29_2_q: Question two. Same table. Now, given that a student walks, what's the chance they're in tenth grade?
+v29_2_trap: Thirty over sixty is one half. That's backwards. That starts with tenth graders.
+v29_2_do: The word given tells you who's in the room. Only walkers. So go down this column. Forty six.
+v29_2_ans: Thirty over forty six is fifteen twenty thirds. Choice D.
+v29_3_q: Question three. Pick anyone. What's the chance they're in ninth grade, or ride the bus?
+v29_3_trap: Forty plus fifty four is ninety four. Trap. These twenty four kids got counted twice.
+v29_3_do: So take them out once. Ninety four minus twenty four is seventy.
+v29_3_ans: Seventy out of one hundred. Choice B. The word or means add, then take out the overlap.
+v29_4_q: Question four. Red is point two five. Blue is point four. And there are twenty eight green marbles. How many in total?
+v29_4_trap: Twenty eight over point four is seventy. But point four is blue. The twenty eight are green.
+v29_4_do: All the chances add up to one. So green is one minus point six five, which is point three five.
+v29_4_ans: Twenty eight over point three five is eighty. Choice C.
+v29_5_q: Question five. Twelve out of eighty students prefer online classes. The school has fourteen hundred. About how many do not?
+v29_5_do: Twelve over eighty is fifteen percent. Fifteen percent of fourteen hundred is two hundred ten.
+v29_5_trap: Choice B. Done? No. That's the students who do. The question says not.
+v29_5_ans: So it's eighty five percent, eleven ninety. Choice C.
+v29_6_q: Question six. Six red pens, fourteen blue. We add red pens until the chance of red is one half. How many do we add?
+v29_6_trap: Half of twenty is ten, so add four? Trap. When you add pens, the total grows too.
+v29_6_do: One half just means red equals blue. Blue stays at fourteen, so red has to be fourteen.
+v29_6_ans: Fourteen minus six is eight. Choice B.
+v29_7_q: Last one. Two hundred people. One twenty have a dog, ninety have a cat, fifty have both. We pick someone with no dog. What's the chance they have a cat?
+v29_7_do: Cat but no dog is ninety minus fifty. That's forty.
+v29_7_trap: Forty out of two hundred is one fifth. Trap. We only pick from people with no dog.
+v29_7_ans: Two hundred minus one twenty is eighty. Forty over eighty is one half. Choice D.
+out2_score: So, out of seven, how many did you get? Be honest, and put it in the comments.
+out2_bye: If one got you, do it again tomorrow without looking.
+v30_1_intro: Seven area and volume questions. The test gives you the formulas, and people still miss these.
+v30_1_q: Question one. The radius grows by ten percent. How much does the area grow?
+v30_1_trap: Ten percent? Trap. Area uses the radius twice.
+v30_1_do: Up ten percent means times one point one. Square it, because area is pi r squared. One point one times one point one is one point two one.
+v30_1_ans: That's twenty one percent more. Choice C.
+v30_2_q: Question two. A cylinder. Diameter six, height ten. What's the volume?
+v30_2_trap: Six squared times ten is three sixty. Choice D. And that's what they want you to do.
+v30_2_do: Look again. Six is the diameter. The formula wants the radius. Three.
+v30_2_ans: Three squared times ten is ninety. Ninety pi. Choice C.
+v30_3_q: Question three. A cube has a surface area of fifty four. What's the volume?
+v30_3_do: A cube has six faces. Fifty four over six is nine, so one face is nine.
+v30_3_trap: And choice A says nine. Don't stop here. That's one face, not the volume.
+v30_3_ans: The side is three. Three cubed is twenty seven. Choice B.
+v30_4_q: Question four. Two similar cones. Heights two and six. The small one holds five. What about the big one?
+v30_4_trap: Three times taller, so three times five, fifteen? Trap. It's also three times wider, and three times deeper.
+v30_4_do: Volume grows in all three directions. Three cubed is twenty seven.
+v30_4_ans: Twenty seven times five is one thirty five. Choice D.
+v30_5_q: Question five. Same radius, same height. The cone holds twelve cups. How many more does the cylinder hold?
+v30_5_do: A cone is one third of its cylinder. So the cylinder holds thirty six.
+v30_5_trap: Choice D says thirty six. Trap. Read it again. How many more.
+v30_5_ans: Thirty six minus twelve is twenty four. Choice C.
+v30_6_q: Question six. A ten by six pool, with a two foot path all the way around. What's the area of the path?
+v30_6_trap: Add two to each side, twelve by eight, and you get thirty six. Trap. The path is on both sides.
+v30_6_do: So add four. The big rectangle is fourteen by ten. That's one forty. Take away the pool, sixty.
+v30_6_ans: Eighty. Choice C.
+v30_7_q: Last one, and it's a hard one. A rectangle has a perimeter of twenty eight, and a diagonal of ten. What's the area?
+v30_7_do: Half the perimeter is fourteen. So you need two sides that add to fourteen, with a diagonal of ten. Six, eight, ten.
+v30_7_trap: Now careful. Half of six times eight is twenty four, choice A. That's just the triangle.
+v30_7_ans: The whole rectangle is six times eight. Forty eight. Choice C.
+out3_score: That's all seven. Put your score in the comments.
+out3_bye: Then send this to someone who's taking the test with you.
+v31_1_intro: Seven angle and triangle questions. Trust the picture, and you'll get burned.
+v31_1_q: Question one. Two parallel lines, and these two angles. What's x?
+v31_1_trap: Set them equal, and you get ten. Trap. Look at them. One is sharp, and one is wide.
+v31_1_do: They're on the same side, between the lines. So they add to one eighty. Five x plus thirty is one eighty.
+v31_1_ans: x is thirty. Choice B. Not equal? Then they add to one eighty.
+v31_2_q: Question two. This side sticks out past the triangle. What's x?
+v31_2_trap: Add all three to one eighty, and you get twenty seven point five. Trap. This one isn't even inside the triangle.
+v31_2_do: The outside angle equals the two far angles added together. Three x plus five equals x plus sixty five.
+v31_2_ans: Two x is sixty. x is thirty. Choice C.
+v31_3_q: Question three. A small triangle inside a big one. Four, six, and five. How long is the bottom?
+v31_3_trap: Six over four times five is seven point five. Trap. Six isn't a side of the big triangle. It's just a piece.
+v31_3_do: The whole side is four plus six, ten. So the big triangle is ten over four, or two point five times bigger.
+v31_3_ans: Two point five times five is twelve point five. Choice C.
+v31_4_q: Question four. An isosceles triangle has a forty degree angle. Which one could not be another angle?
+v31_4_do: There are two ways to draw it. The forty on top gives seventy and seventy. Or two forties on the bottom, and one hundred on top.
+v31_4_trap: So one hundred looks strange, but it works. Forget the second triangle, and you pick C.
+v31_4_ans: One ten never shows up. Choice D.
+v31_5_q: Question five. Two sides are five and nine. The third side is a whole number. How many lengths could it be?
+v31_5_do: It has to be more than nine minus five, four. And less than nine plus five, fourteen.
+v31_5_trap: Count four and fourteen, and you get eleven. Trap. At fourteen, the triangle goes flat.
+v31_5_ans: Five through thirteen. That's nine lengths. Choice A.
+v31_6_q: Question six. Similar triangles, sides three to five. The small area is eighteen. What's the big one?
+v31_6_trap: Eighteen times five thirds is thirty. Trap. That's how lengths grow. Areas grow by the square.
+v31_6_do: So square the ratio. Three to five becomes nine to twenty five. Eighteen is two nines.
+v31_6_ans: So you need two twenty fives. Fifty. Choice C.
+v31_7_q: Last one. A six foot person has a four foot shadow. A tree has a twenty two foot shadow. How tall is the tree?
+v31_7_trap: The person is two feet taller than the shadow, so the tree is twenty four? Trap. Shadows multiply. They don't add.
+v31_7_do: Six over four is one point five. Everything is one point five times its shadow.
+v31_7_ans: Twenty two times one point five is thirty three. Choice C.
+v32_1_intro: Seven trig questions. You only need right triangles, and a little suspicion.
+v32_1_q: Question one. Sine of A is three fifths. What's tangent of B?
+v32_1_do: Draw it. Across from A is three. The long side is five. So the other side is four.
+v32_1_trap: Three fourths is tangent of A. That's the trap. They asked about B.
+v32_1_ans: Stand at B. Opposite is four, next to it is three. Four thirds. Choice D.
+v32_2_q: Question two. The sine of one angle equals the cosine of another. What's x?
+v32_2_trap: Set them equal, and x is ten. Trap. Sine and cosine don't match when the angles are equal.
+v32_2_do: They match when the angles add to ninety. Three x plus thirty is ninety.
+v32_2_ans: x is twenty. Choice B. Sine equals cosine? Think ninety.
+v32_3_q: Question three. Two equal sides, one right angle, and the long side is ten. What's the perimeter?
+v32_3_trap: Multiply by root two, and each leg is fourteen. Trap. A leg can't be longer than the long side.
+v32_3_do: So divide by root two instead. Each leg is five root two, about seven.
+v32_3_ans: Add all three sides. Ten plus ten root two. Choice C.
+v32_4_q: Question four. Every side is eight. What's the area?
+v32_4_trap: Half of eight times eight is thirty two. Trap. Eight is the slanted side, not the height.
+v32_4_do: Cut it in half. The bottom is four, the slant is eight, so the height is four root three.
+v32_4_ans: Half of eight times four root three is sixteen root three. Choice B.
+v32_5_q: Question five. A twenty five foot ladder, seven feet from the wall. The bottom slides out eight more feet. How far does the top drop?
+v32_5_trap: Eight? Nope. That's the trap. The ladder keeps its length, so solve two triangles.
+v32_5_do: Before, it's seven, twenty four, twenty five. After, the bottom is fifteen, so the top is at twenty.
+v32_5_ans: Twenty four minus twenty is four. Choice A.
+v32_6_q: Question six. A five, twelve, thirteen triangle. Now make it three times bigger. What's the sine of the smallest angle?
+v32_6_trap: Fifteen thirteenths? Trap. A sine can never be more than one.
+v32_6_do: Every side got three times longer, so the threes cancel. Fifteen over thirty nine is five thirteenths.
+v32_6_ans: Five thirteenths. Choice B. Bigger triangle, same angles, same sine.
+v32_7_q: Last one. The unit circle. What's the sine of seven pi over six?
+v32_7_do: Pi is half way around. Seven pi over six goes thirty degrees past that. Sine is the height.
+v32_7_trap: Sine of thirty is one half. That's choice C, and it's the trap. Look where the point is.
+v32_7_ans: It's below the line. So the height is negative one half. Choice B.
