@@ -24,5 +24,7 @@
   "notify_subscribers": true,
   "thumbnail": "thumbnail.png",
   "captions": "captions.srt",
-  "video_url": "https://raw.githubusercontent.com/kultann/samsonsatprep-autopost/longform-media/37_text-structure-purpose.mp4"
+  "video_url": "https://raw.githubusercontent.com/kultann/samsonsatprep-autopost/longform-media/37_text-structure-purpose.mp4",
+  "manual": true,
+  "paused": "2026-12-27: Samson said the Desmos video is made like a Short, not a full-length video. On hold until the full-length version is approved. Remove both keys to resume."
 }
