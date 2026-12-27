@@ -1,0 +1,31 @@
+{
+ "id": "reel35_traps1",
+ "publish_at": "2027-01-03T15:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "5 SAT traps in 20 seconds.\n\n1. A square foot is 144 square inches, not 12.\n2. The middle row of a table isn't the median. Count the people.\n3. f(a) is the output. a is the input.\n4. The longest rod in a box goes corner to opposite corner, not along the floor.\n5. Up 30%, then down 20% is only up 4%.\n\nWhich one got you?",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Which number got you?",
+ "youtube": {
+  "title": "5 SAT Math Traps in 20 Seconds",
+  "description": "144 square inches in a square foot. The median comes from the people, not the rows. f(a) is the output. The longest rod runs corner to opposite corner. Up 30% then down 20% is up 4%.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}
