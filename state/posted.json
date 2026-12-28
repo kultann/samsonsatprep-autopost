@@ -5839,5 +5839,21 @@
       "at": "2026-12-28T15:31:36+00:00",
       "id": "JH78VXE7vkw"
     }
+  },
+  "reel21_boyfriends": {
+    "facebook": {
+      "at": "2026-12-28T21:02:20+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/1225395986839550/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'co",
+      "id": "1225395986839550"
+    },
+    "instagram": {
+      "at": "2026-12-28T21:01:34+00:00",
+      "first_comment": "17893521555485310",
+      "id": "18022795106978127"
+    },
+    "youtube": {
+      "at": "2026-12-28T21:01:37+00:00",
+      "id": "aQ0Mo9gZS64"
+    }
   }
 }
