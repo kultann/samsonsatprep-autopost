@@ -22,6 +22,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The branch's latest commit, not the one from when this run was queued. A run that waited
+          # behind a slow one would otherwise read an old posted.json and post everything again.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -90,4 +94,10 @@ jobs:
           git add -A posts   # short videos pruned after they're posted everywhere
           git diff --cached --quiet && exit 0
           git commit -m "log: posted $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          # someone else may have pushed meanwhile; losing this commit would mean posting twice
+          for i in 1 2 3 4 5; do
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            git pull --rebase origin "$GITHUB_REF_NAME" || { git rebase --abort 2>/dev/null || true; }
+            sleep 5
+          done
+          exit 1
