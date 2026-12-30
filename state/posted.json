@@ -5976,6 +5976,22 @@
       "id": "2oi6MVXtb70"
     }
   },
+  "reel23_cooked": {
+    "facebook": {
+      "at": "2026-12-30T21:02:24+00:00",
+      "first_comment_error": "POST https://graph.facebook.com/v26.0/1204901455283397/comments -> 403: {'error': {'message': '(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.', 'type': 'OAuthException', 'co",
+      "id": "1204901455283397"
+    },
+    "instagram": {
+      "at": "2026-12-30T21:01:49+00:00",
+      "first_comment": "18008679615043726",
+      "id": "18107263619381291"
+    },
+    "youtube": {
+      "at": "2026-12-30T21:01:52+00:00",
+      "id": "DC9fcNyFv5k"
+    }
+  },
   "reel24_desmos": {
     "facebook": {
       "at": "2026-12-30T15:46:32+00:00",
