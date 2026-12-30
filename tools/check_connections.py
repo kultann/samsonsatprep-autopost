@@ -66,6 +66,17 @@ else:
     except Exception as e:
         report("Facebook Page token", False, facebook._scrub(e))
 
+# 2c. Threads (repo variable THREADS)
+if not os.environ.get("THREADS_ACCESS_TOKEN"):
+    print("SKIP Threads -> THREADS_ACCESS_TOKEN not set")
+else:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from autopost import threads
+    try:
+        report("Threads token", True, f"@{threads.verify()['username']}, THREADS={os.environ.get('THREADS') or '0'}")
+    except Exception as e:
+        report("Threads token", False, threads._scrub(e))
+
 # 3. TikTok (skipped while the bot doesn't post to TikTok: TIKTOK_ENABLED unset/0, the default since 2026-10-13)
 key, sec, rt = (os.environ.get(k) for k in ("TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET", "TIKTOK_REFRESH_TOKEN"))
 if (os.environ.get("TIKTOK_ENABLED", "") or "0").strip().lower() not in ("1", "true", "yes", "on"):
