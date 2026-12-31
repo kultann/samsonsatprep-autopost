@@ -1,0 +1,31 @@
+{
+ "id": "reel37_askfriends",
+ "publish_at": "2027-01-03T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "ask your friends which SAT moment you are 😭 no arguing\n\n1. changing the right answer to the wrong one\n2. finishing 12 minutes early (scary)\n3. typing 4 + 4 into Desmos\n4. getting C four times in a row\n5. reading the same sentence 9 times\n6. module 2 feeling easy. too easy.\n\nsend this to a friend and comment the number they pick 👇",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#highschool",
+  "#studentmemes"
+ ],
+ "first_comment": "what number did they give you?",
+ "youtube": {
+  "title": "Ask Your Friends Which SAT Moment You Are",
+  "description": "Changing the right answer, typing 4 + 4 into Desmos, or module 2 feeling too easy? Send this to a friend and comment the number they pick.",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#highschool",
+   "#studentmemes"
+  ]
+ }
+}
