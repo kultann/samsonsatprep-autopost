@@ -1,0 +1,31 @@
+{
+ "id": "reel49_euler",
+ "publish_at": "2027-01-07T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "e, i and π make exactly −1. Add 1 and you get 0.\n\nπ never ends. e never ends. i isn't even real. But e to the iπ means start at 1 and go halfway around a circle, and that lands on −1. So e^(iπ) + 1 = 0.\n\nWho should fight next? Follow @samsonsatprep.\n\nFree SAT practice at samsonsatprep.com",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#mathtok"
+ ],
+ "first_comment": "Who should fight next?",
+ "youtube": {
+  "title": "3 Weird Numbers Make Zero: e, i and π (Part 11)",
+  "description": "e^(iθ) moves around a circle of radius 1. At θ = π you are halfway around, at −1. This one is not on the SAT, it is just beautiful.\n\nFree SAT practice at samsonsatprep.com",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#mathtok"
+  ]
+ }
+}

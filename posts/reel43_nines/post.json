@@ -1,0 +1,31 @@
+{
+ "id": "reel43_nines",
+ "publish_at": "2027-01-05T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "0.999… is exactly 1. No rounding.\n\nTry to find the gap between them: 0.000… and the zeros never end, so the gap is 0. Still not sure? 1/3 = 0.333… Multiply both sides by 3 and you get 1 = 0.999…\n\nPart 10 has two infinities. Follow @samsonsatprep.\n\nFree SAT practice at samsonsatprep.com",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#mathtok"
+ ],
+ "first_comment": "Are you convinced?",
+ "youtube": {
+  "title": "0.999… Is Exactly 1 (Part 9)",
+  "description": "1/3 = 0.333…, so 3 × 1/3 = 0.999…, and 3 × 1/3 is 1. Two ways to write the same number.\n\nFree SAT practice at samsonsatprep.com",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#mathtok"
+  ]
+ }
+}

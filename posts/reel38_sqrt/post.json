@@ -1,0 +1,31 @@
+{
+ "id": "reel38_sqrt",
+ "publish_at": "2027-01-04T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "This square root deletes an answer.\n\n(x − 3)² = 25. Take the root and you get x − 3 = 5, so x = 8. But (−5)² is 25 too, so x − 3 can also be −5, and that gives x = −2. The solutions add up to 6, not 8.\n\nFree SAT practice at samsonsatprep.com",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you say 8?",
+ "youtube": {
+  "title": "This Square Root Deletes an Answer (SAT Math)",
+  "description": "When you take the square root of both sides, write ±. Here x − 3 = ±5, so x = 8 or x = −2, and they add up to 6.\n\nFree SAT practice at samsonsatprep.com",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

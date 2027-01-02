@@ -1,0 +1,31 @@
+{
+ "id": "reel40_onezero",
+ "publish_at": "2027-01-04T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "1 ÷ 0 isn't infinity.\n\n1 ÷ 0.1 = 10 and 1 ÷ 0.001 = 1,000, so it looks like it's heading for infinity. Come from the negative side and 1 ÷ (−0.1) = −10, then −1,000. Same zero, opposite directions. That's why 1 ÷ 0 is undefined.\n\nPart 9 is a number that's \"almost\" 1. Follow @samsonsatprep.\n\nFree SAT practice at samsonsatprep.com",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#mathtok"
+ ],
+ "first_comment": "So is 0.999… the same as 1?",
+ "youtube": {
+  "title": "1 ÷ 0 Isn't Infinity (Part 8)",
+  "description": "1/x goes up forever on one side of 0 and down forever on the other, so 1/0 has no answer. It's undefined.\n\nFree SAT practice at samsonsatprep.com",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#mathtok"
+  ]
+ }
+}

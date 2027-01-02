@@ -1,0 +1,31 @@
+{
+ "id": "reel47_pizza",
+ "publish_at": "2027-01-07T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "One big pizza beats two.\n\nOne 18-inch pizza or two 12-inch pizzas? Pizza is area, and the area is π times the radius squared. The big one is 81π. Each small one is 36π, so two of them make 72π. Get the one big pizza.\n\nFree SAT practice at samsonsatprep.com",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Which one would you have ordered?",
+ "youtube": {
+  "title": "One Big Pizza Beats Two (SAT Math)",
+  "description": "The inches on the box are the diameter. 18-inch: 9² × π = 81π. Two 12-inch: 2 × 6² × π = 72π.\n\nFree SAT practice at samsonsatprep.com",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

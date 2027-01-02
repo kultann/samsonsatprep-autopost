@@ -1,0 +1,31 @@
+{
+ "id": "reel44_foil",
+ "publish_at": "2027-01-06T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "(x + 3)² isn't x² + 9.\n\nDraw a square with sides x + 3. One piece is x² and one piece is 9, but there are two more pieces, each 3 by x. So (x + 3)² = x² + 6x + 9, and b is 6.\n\nFree SAT practice at samsonsatprep.com",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Who forgets the middle every time?",
+ "youtube": {
+  "title": "(x + 3)² Isn't x² + 9 (SAT Trap)",
+  "description": "(x + 3)² = x² + 3x + 3x + 9 = x² + 6x + 9. The middle is what people forget.\n\nFree SAT practice at samsonsatprep.com",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}

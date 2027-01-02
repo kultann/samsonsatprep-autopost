@@ -1,0 +1,31 @@
+{
+ "id": "reel46_infminus",
+ "publish_at": "2027-01-06T20:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "∞ − ∞ isn't zero.\n\nAs x gets huge, x + 5 and x both go to infinity, and the gap between them is always 5. But x² and x both go to infinity too, and that gap never stops growing: 90, then 9,900. It depends who grows faster, so ∞ − ∞ is undefined.\n\nPart 11 brings pi. Follow @samsonsatprep.\n\nFree SAT practice at samsonsatprep.com",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATprep",
+  "#mathtok"
+ ],
+ "first_comment": "What did you think it was?",
+ "youtube": {
+  "title": "∞ − ∞ Isn't Zero (Part 10)",
+  "description": "(x + 5) − x is always 5, but x² − x keeps growing. Both look like ∞ − ∞, so it has no single answer.\n\nFree SAT practice at samsonsatprep.com",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep",
+   "#mathtok"
+  ]
+ }
+}

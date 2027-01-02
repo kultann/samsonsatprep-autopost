@@ -1,0 +1,31 @@
+{
+ "id": "reel41_average",
+ "publish_at": "2027-01-05T09:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "platforms": [
+  "instagram",
+  "youtube"
+ ],
+ "caption": "30 and 60 don't average to 45.\n\nYou drive 60 miles at 30 mph, then 60 miles back at 60 mph. Going took 2 hours and coming back took 1. That's 120 miles in 3 hours, so your average speed is 40 mph.\n\nFree SAT practice at samsonsatprep.com",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#DigitalSAT",
+  "#SATmath",
+  "#SATtips"
+ ],
+ "first_comment": "Did you say 45?",
+ "youtube": {
+  "title": "30 and 60 Don't Average to 45 (SAT Math)",
+  "description": "Average speed = total distance ÷ total time. You spend more time at the slower speed, so it counts more.\n\nFree SAT practice at samsonsatprep.com",
+  "hashtags": [
+   "#SAT",
+   "#SATprep",
+   "#DigitalSAT",
+   "#SATmath",
+   "#SATtips"
+  ]
+ }
+}
